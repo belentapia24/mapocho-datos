@@ -1,8 +1,12 @@
 """Mira las fuentes de agua y avisa qué cambió. No interpreta ni cambia datos del sitio."""
 import json, re, html, os, urllib.request, datetime
 def mirar(u):
-    r=urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'mapocho-datos (sitio ciudadano)'}),timeout=60)
-    t=r.read().decode('utf-8','replace')
+    if 'sniaqa.mop.gob.cl' in u:  # la lista se arma en el navegador
+        from playwright.sync_api import sync_playwright
+        with sync_playwright() as p:
+            b=p.chromium.launch(); g=b.new_page(); g.goto(u,wait_until='networkidle',timeout=90000); t=g.content(); b.close()
+    else:
+        t=urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'mapocho-datos (sitio ciudadano)'}),timeout=60).read().decode('utf-8','replace')
     docs=sorted(set(re.findall(r'(?:href|src)=["\']([^"\']+\.(?:pdf|xlsx?|csv))',t,re.I)))
     t=re.sub(r'(?is)<(script|style|noscript)\b.*?</\1>',' ',t)
     lineas=[' '.join(html.unescape(x).split()) for x in re.sub(r'<[^>]+>','\n',t).split('\n')]

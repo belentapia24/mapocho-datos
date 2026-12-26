@@ -17,6 +17,7 @@ jobs:
       - name: Recuperar lo visto la última vez
         run: |
           git fetch -q origin vigia && git show FETCH_HEAD:estado.json > estado.json || rm -f estado.json
+      - run: pip install playwright && playwright install --with-deps chromium
       - run: python robot/vigia_agua.py
       - name: Guardar
         run: |
