@@ -340,8 +340,7 @@
    "d": "Lechuga de Til Til (RM), visto en TikTok. No declara sobre su agua",
    "s": "U",
    "p": "Lechuga",
-   "mostrar": "no",
-   "motivo": "se vende en Unimarc, aún no incluido"
+   "mostrar": "sí"
   }
  },
  "SUPERS": [
@@ -353,5 +352,16 @@
   "Jumbo": "Frutas y verduras propias",
   "Santa Isabel": "Frutas y verduras propias",
   "Lider": "Multimarca"
- }
+ },
+ "LETRAS": {
+  "Jumbo": "J",
+  "Santa Isabel": "S",
+  "Lider": "L",
+  "Frest": "F",
+  "Unimarc": "U"
+ },
+ "SOLO_CON_MARCA": [
+  "Frest",
+  "Unimarc"
+ ]
 }
