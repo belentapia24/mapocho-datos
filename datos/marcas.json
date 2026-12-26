@@ -337,10 +337,11 @@
   },
   "Cuatro Estaciones": {
    "t": "sd",
-   "d": "Lechuga de Til Til (RM), visto en TikTok. No declara sobre su agua",
+   "d": "Declara origen Til Til (RM). No declara sobre su agua",
    "s": "U",
    "p": "Lechuga",
-   "mostrar": "sí"
+   "mostrar": "sí",
+   "fuente": "TikTok (falta link y fecha)"
   }
  },
  "SUPERS": [
