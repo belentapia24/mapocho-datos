@@ -12,6 +12,7 @@ try:
     for u in [l for l in links if 'Diario' in l]:
         try:
             b=bajar(u)
+            open(u.rsplit('/',1)[1],'wb').write(b)
             if u.endswith('.xlsx'):
                 import openpyxl
                 wb=openpyxl.load_workbook(io.BytesIO(b),read_only=True,data_only=True)
