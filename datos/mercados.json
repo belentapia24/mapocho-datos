@@ -1,0 +1,45 @@
+{
+ "REG": {
+  "Arica y Parinacota": [
+   "Arica"
+  ],
+  "Coquimbo": [
+   "La Serena",
+   "Ovalle / Limarí"
+  ],
+  "Maule": [
+   "Talca"
+  ],
+  "Ñuble": [
+   "Chillán"
+  ],
+  "Biobío": [
+   "Concepción"
+  ],
+  "La Araucanía": [
+   "Temuco"
+  ],
+  "Los Lagos": [
+   "Puerto Montt"
+  ]
+ },
+ "NOMBRE": {
+  "Arica": "Agrícola del Norte",
+  "La Serena": "La Palmera, La Serena",
+  "Ovalle / Limarí": "Comercializadora Limarí",
+  "Talca": "Macroferia de Talca",
+  "Chillán": "Terminal de Chillán",
+  "Concepción": "Vega Monumental",
+  "Temuco": "Vega Modelo",
+  "Puerto Montt": "Feria Lagunitas"
+ },
+ "LOCALES": {
+  "M": [
+   "Vega Central",
+   "Lo Valledor"
+  ],
+  "V": [
+   "La Calera"
+  ]
+ }
+}
