@@ -1,0 +1,27 @@
+"""Mira las fuentes de agua y avisa qué cambió. No interpreta ni cambia datos del sitio."""
+import json, re, html, os, urllib.request, datetime
+def mirar(u):
+    r=urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'mapocho-datos (sitio ciudadano)'}),timeout=60)
+    t=r.read().decode('utf-8','replace')
+    docs=sorted(set(re.findall(r'(?:href|src)=["\']([^"\']+\.(?:pdf|xlsx?|csv))',t,re.I)))
+    t=re.sub(r'(?is)<(script|style|noscript)\b.*?</\1>',' ',t)
+    lineas=[' '.join(html.unescape(x).split()) for x in re.sub(r'<[^>]+>','\n',t).split('\n')]
+    return {'lineas':sorted({x for x in lineas if len(x)>3}),'documentos':docs}
+def main():
+    antes=json.load(open('estado.json')) if os.path.exists('estado.json') else {}
+    ahora,rep,cambios={}, ['# Fuentes de agua','Revisado (UTC): '+datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='minutes')],[]
+    for n,u in json.load(open('robot/fuentes-agua.json')).items():
+        try: a=mirar(u)
+        except Exception as e:
+            rep.append(f'- **{n}:** no se pudo leer ({e})'); 
+            if n in antes: ahora[n]=antes[n]
+            continue
+        ahora[n]=a; p=antes.get(n)
+        rep.append(f'- **{n}:** leída ({len(a["lineas"])} líneas, {len(a["documentos"])} documentos) · {u}')
+        if not p: continue
+        nl=[x for x in a['lineas'] if x not in p['lineas']]; nd=[x for x in a['documentos'] if x not in p['documentos']]
+        if nl or nd: cambios+=[f'\n## Cambió: {n}',u]+['- Documento nuevo: '+x for x in nd[:15]]+['- '+x[:250] for x in nl[:15]]
+    json.dump(ahora,open('estado.json','w'),ensure_ascii=False,indent=1)
+    open('resumen-agua.md','w').write('\n'.join(rep+(cambios or ['\nSin cambios.']))+'\n')
+    print('\n'.join(rep+cambios))
+main()
