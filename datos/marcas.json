@@ -13,7 +13,8 @@
     "Lechuga": "SL",
     "Papa": "L",
     "Choclo": "L"
-   }
+   },
+   "mostrar": "sí"
   },
   "Pura Hoja": {
    "t": "ve",
@@ -21,28 +22,32 @@
    "ok": 1,
    "d": "Declara producir en el Valle del Aconcagua con pozos profundos",
    "s": "JS",
-   "p": "Lechuga"
+   "p": "Lechuga",
+   "mostrar": "sí"
   },
   "Agrosano": {
    "t": "ve",
    "dec": 1,
    "d": "Declara no usar agua del Mapocho",
    "s": "JL",
-   "p": "Albahaca|Apio|Brotes y diente de dragón|Cebollín|Ensaladas y mix|Espinaca|Rabanito|Repollo|Rúcula|Zanahoria"
+   "p": "Albahaca|Apio|Brotes y diente de dragón|Cebollín|Ensaladas y mix|Espinaca|Rabanito|Repollo|Rúcula|Zanahoria",
+   "mostrar": "sí"
   },
   "Huertos del Ranco": {
    "t": "ve",
    "ok": 1,
    "d": "No declara sobre su agua. Opera en Río Bueno (Los Ríos)",
    "s": "SL",
-   "p": "Brócoli|Espinaca|Lechuga|Papa|Repollitos de Bruselas"
+   "p": "Brócoli|Espinaca|Lechuga|Papa|Repollitos de Bruselas",
+   "mostrar": "sí"
   },
   "Agro Organics": {
    "t": "ve",
    "ok": 1,
    "d": "No declara sobre su agua. Cultiva en San Vicente (O’Higgins)",
    "s": "J",
-   "p": "Ají|Zapallo"
+   "p": "Ají|Zapallo",
+   "mostrar": "sí"
   },
   "Rocky": {
    "t": "ve",
@@ -51,7 +56,8 @@
    "d": "Declara cultivar en Ocoa (Hijuelas, Valparaíso) con agua de pozos profundos",
    "s": "JSL",
    "p": "Tomate cherry",
-   "u": "https://rocky.cl/"
+   "u": "https://rocky.cl/",
+   "mostrar": "sí"
   },
   "Sofruco": {
    "t": "ve",
@@ -59,21 +65,24 @@
    "d": "No declara sobre su agua. Dice cultivar en Peumo (O’Higgins)",
    "s": "JL",
    "p": "Naranja|Mandarina",
-   "u": "https://www.sofruco.com/nuestros-campos/"
+   "u": "https://www.sofruco.com/nuestros-campos/",
+   "mostrar": "sí"
   },
   "Plátano importado": {
    "t": "ve",
    "ok": 1,
    "d": "Desde Ecuador. Revisa el país en la etiqueta",
    "s": "JSL",
-   "p": "Plátano"
+   "p": "Plátano",
+   "mostrar": "sí"
   },
   "Piña importada": {
    "t": "ve",
    "ok": 1,
    "d": "Desde Ecuador. Revisa el país en la etiqueta",
    "s": "L",
-   "p": "Piña"
+   "p": "Piña",
+   "mostrar": "sí"
   },
   "Genial": {
    "t": "ve",
@@ -83,58 +92,67 @@
    "p": "Apio|Ensaladas y mix|Lechuga|Repollo|Zanahoria",
    "x": {
     "Cebolla": "JL"
-   }
+   },
+   "mostrar": "sí"
   },
   "Propal": {
    "t": "sd",
    "d": "No declara sobre su agua. Solo informa que es palta chilena",
    "s": "L",
-   "p": "Palta"
+   "p": "Palta",
+   "mostrar": "sí"
   },
   "Punto Azul": {
    "t": "ve",
    "ok": 1,
    "d": "Distribuye Proverde y Pura Hoja. Su zanahoria baby es importada de EE. UU., según Jumbo",
    "s": "J",
-   "p": "Zanahoria"
+   "p": "Zanahoria",
+   "mostrar": "sí"
   },
   "De Coquimbo": {
    "t": "ve",
    "ok": 1,
    "d": "Origen declarado por la tienda",
    "s": "F",
-   "p": "Acelga|Apio|Brócoli|Zanahoria|Lechuga|Espinaca"
+   "p": "Acelga|Apio|Brócoli|Zanahoria|Lechuga|Espinaca",
+   "mostrar": "sí"
   },
   "De Lampa": {
    "t": "am",
    "d": "Región Metropolitana",
    "s": "F",
-   "p": "Perejil|Cilantro"
+   "p": "Perejil|Cilantro",
+   "mostrar": "sí"
   },
   "Cebolla morada de Lampa": {
    "t": "am",
    "d": "Región Metropolitana",
    "s": "F",
-   "p": "Cebolla"
+   "p": "Cebolla",
+   "mostrar": "sí"
   },
   "De Calera de Tango": {
    "t": "am",
    "d": "Región Metropolitana",
    "s": "F",
-   "p": "Rúcula"
+   "p": "Rúcula",
+   "mostrar": "sí"
   },
   "Cebolla de la Sexta Región": {
    "t": "ve",
    "ok": 1,
    "d": "Origen declarado por la tienda",
    "s": "F",
-   "p": "Cebolla"
+   "p": "Cebolla",
+   "mostrar": "sí"
   },
   "Vegus": {
    "t": "am",
    "d": "No declara sobre su agua. Región Metropolitana y Villarrica",
    "s": "JL",
-   "p": "Acelga|Apio|Cebollín|Espinaca|Limón|Rúcula|Tomate cherry|Zanahoria"
+   "p": "Acelga|Apio|Cebollín|Espinaca|Limón|Rúcula|Tomate cherry|Zanahoria",
+   "mostrar": "sí"
   },
   "Agrolam": {
    "t": "ve",
@@ -144,33 +162,38 @@
    "p": "Acelga|Albahaca|Berro|Espinaca|Kale|Perejil|Rúcula",
    "x": {
     "Ensaladas y mix": "J"
-   }
+   },
+   "mostrar": "sí"
   },
   "Ecocultiva": {
    "t": "ve",
    "dec": 1,
    "d": "Declara cultivar en Casablanca con pozo profundo (Instagram). Su web menciona Lampa",
    "s": "JL",
-   "p": "Acelga|Cebollín|Ensaladas y mix|Puerro|Rúcula|Zanahoria|Zapallo"
+   "p": "Acelga|Cebollín|Ensaladas y mix|Puerro|Rúcula|Zanahoria|Zapallo",
+   "mostrar": "sí"
   },
   "Fresh Cut": {
    "t": "ve",
    "dec": 1,
    "d": "Declara tener 2 pozos profundos en Lampa y no usar agua del Mapocho",
    "s": "JL",
-   "p": "Acelga|Albahaca|Ensaladas y mix|Espinaca|Kale|Lechuga|Rúcula"
+   "p": "Acelga|Albahaca|Ensaladas y mix|Espinaca|Kale|Lechuga|Rúcula",
+   "mostrar": "sí"
   },
   "Más Vida": {
    "t": "am",
    "d": "Sin información sobre su agua. Región Metropolitana: Calera de Tango",
    "s": "JL",
-   "p": "Endibia|Brotes de alfalfa"
+   "p": "Endibia|Brotes de alfalfa",
+   "mostrar": "sí"
   },
   "Huertorganic": {
    "t": "am",
    "d": "No declara sobre su agua. Región Metropolitana: Talagante",
    "s": "L",
-   "p": ""
+   "p": "",
+   "mostrar": "sí"
   },
   "Minuto Verde": {
    "t": "sd",
@@ -201,7 +224,8 @@
     "Mango congelado": "JL",
     "Piña congelada": "J",
     "Verduras congeladas": "JSL"
-   }
+   },
+   "mostrar": "sí"
   },
   "Cuisine & Co": {
    "t": "sd",
@@ -232,7 +256,8 @@
     "Mango congelado": "J",
     "Moras congeladas": "J",
     "Verduras congeladas": "JS"
-   }
+   },
+   "mostrar": "sí"
   },
   "Frutos del Maipo": {
    "t": "ve",
@@ -250,21 +275,24 @@
     "Porotos granados congelados": "JL",
     "Cebolla congelada": "JL",
     "Pimentones congelados": "JL"
-   }
+   },
+   "mostrar": "sí"
   },
   "Sociedad Santa María": {
    "t": "ve",
    "ok": 1,
    "d": "Fuera de la RM: La Cruz (Valparaíso), según su etiqueta. No encontramos declaración sobre su agua",
    "s": "L",
-   "p": "Palta"
+   "p": "Palta",
+   "mostrar": "sí"
   },
   "Verde Aroma": {
    "t": "ve",
    "ok": 1,
    "d": "Fuera de la RM: su empresa está en Molina (Maule). No declara sobre su agua",
    "s": "JL",
-   "p": "Ají|Albahaca|Ciboulette|Cilantro|Menta|Orégano|Tomate cherry"
+   "p": "Ají|Albahaca|Ciboulette|Cilantro|Menta|Orégano|Tomate cherry",
+   "mostrar": "sí"
   },
   "Hortinorte": {
    "t": "ve",
@@ -272,27 +300,31 @@
    "ok": 1,
    "d": "Declara regar con agua del río Elqui y pozos profundos (Instagram)",
    "s": "L",
-   "p": "Apio|Brócoli|Coliflor|Lechuga|Repollo"
+   "p": "Apio|Brócoli|Coliflor|Lechuga|Repollo",
+   "mostrar": "sí"
   },
   "Hortinorte (fruta)": {
    "t": "ve",
    "ok": 1,
    "d": "Declara regar con agua del río Elqui (Instagram)",
    "s": "L",
-   "p": "Chirimoya|Limón|Papaya"
+   "p": "Chirimoya|Limón|Papaya",
+   "mostrar": "sí"
   },
   "Dole": {
    "t": "sd",
    "d": "No declara sobre su agua. Sin dato de origen",
    "s": "JL",
-   "p": "Ensaladas y mix|Zanahoria"
+   "p": "Ensaladas y mix|Zanahoria",
+   "mostrar": "sí"
   },
   "Natures Farm": {
    "t": "ve",
    "ok": 1,
    "d": "Planta en Quintero (Valparaíso). No declara sobre su agua",
    "s": "L",
-   "p": "Champiñón"
+   "p": "Champiñón",
+   "mostrar": "sí"
   },
   "Agrícola Los Colonos": {
    "t": "ve",
@@ -300,14 +332,16 @@
    "d": "Origen Coquimbo, según etiqueta. No declara sobre su agua",
    "s": "",
    "p": "Choclo",
-   "pendiente": "No se muestra: falta saber dónde se vende"
+   "mostrar": "no",
+   "motivo": "falta saber dónde se vende"
   },
   "Cuatro Estaciones": {
    "t": "sd",
    "d": "Lechuga de Til Til (RM), visto en TikTok. No declara sobre su agua",
    "s": "U",
    "p": "Lechuga",
-   "pendiente": "No se muestra: se vende en Unimarc, aún no incluido"
+   "mostrar": "no",
+   "motivo": "se vende en Unimarc, aún no incluido"
   }
  },
  "SUPERS": [
