@@ -2,8 +2,9 @@ name: Robot ODEPA
 on:
   workflow_dispatch:
   schedule:
-    # Cada hora, lunes a viernes: 08:17 a 20:17 en horario de verano de Chile (07:17 a 19:17 en invierno)
-    - cron: '17 11-23 * * 1-5'
+    # Lunes a viernes: a las 12:00 de Chile y luego cada hora hasta las 20:00
+    - cron: '0 12-20 * * 1-5'
+      timezone: 'America/Santiago'
   push:
     branches: [main]
     paths: ['robot/**', '.github/workflows/robot-odepa.yml']
