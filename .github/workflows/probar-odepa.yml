@@ -1,0 +1,23 @@
+name: Probar descarga ODEPA
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['robot/**', '.github/workflows/probar-odepa.yml']
+permissions:
+  contents: write
+jobs:
+  probar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install openpyxl
+      - run: python robot/probar.py
+      - name: Guardar resultado en otra rama
+        run: |
+          git config user.name "robot"
+          git config user.email "robot@users.noreply.github.com"
+          git checkout -B prueba-odepa
+          git add -f resultado.md
+          git commit -m "Resultado de la prueba"
+          git push -f origin prueba-odepa
