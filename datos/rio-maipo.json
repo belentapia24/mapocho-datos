@@ -1,0 +1,37 @@
+{
+ "MAIPO": {
+  "muestreo": "20 dic 2026",
+  "publicado": "24 dic 2026",
+  "estado": "✕ No cumple la norma de riego",
+  "medido": "Más de 1 mg/L",
+  "limite": "hasta 0,20 mg/L",
+  "extra": "En algunos sectores.",
+  "subtitulo": "Entre Cuncumén y Santo Domingo",
+  "fuente1": [
+   "PUCV y UPLA, en BioBioChile, 24 dic",
+   "https://www.biobiochile.cl/noticias/nacional/region-de-valparaiso/2026/12/24/aguas-del-rio-maipo-tendrian-manganeso-sobre-limite-permitido-segun-analisis-preliminar-de-pucv-y-upla.shtml"
+  ],
+  "fuente2": [
+   "Diario El Pulso, 25 dic",
+   "https://www.diarioelpulso.cl/2026/12/25/crisis-de-los-bronces-informe-preliminar-detecta-manganeso-hasta-54-veces-por-sobre-el-limite-de-riego-en-el-rio-maipo/"
+  ],
+  "dga": "La Dirección General de Aguas dice que los niveles están dentro del rango histórico y no prueban relación con Los Bronces. ",
+  "dgaFuente": [
+   "BioBioChile, 25 dic",
+   "https://www.biobiochile.cl/noticias/nacional/region-de-valparaiso/2026/12/25/dga-por-mediciones-en-rio-maipo-estan-dentro-de-rango-historico-y-no-prueban-relacion-con-los-bronces.shtml"
+  ],
+  "pozoEstado": "✕ Manganeso sobre la norma de riego",
+  "pozo": [
+   [
+    "PUCV",
+    "1,004",
+    "5,0"
+   ],
+   [
+    "UPLA",
+    "0,403",
+    "2,0"
+   ]
+  ]
+ }
+}

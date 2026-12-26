@@ -286,6 +286,28 @@
    "d": "No declara sobre su agua. Sin dato de origen",
    "s": "JL",
    "p": "Ensaladas y mix|Zanahoria"
+  },
+  "Natures Farm": {
+   "t": "ve",
+   "ok": 1,
+   "d": "Planta en Quintero (Valparaíso). No declara sobre su agua",
+   "s": "L",
+   "p": "Champiñón"
+  },
+  "Agrícola Los Colonos": {
+   "t": "ve",
+   "ok": 1,
+   "d": "Origen Coquimbo, según etiqueta. No declara sobre su agua",
+   "s": "",
+   "p": "Choclo",
+   "pendiente": "No se muestra: falta saber dónde se vende"
+  },
+  "Cuatro Estaciones": {
+   "t": "sd",
+   "d": "Lechuga de Til Til (RM), visto en TikTok. No declara sobre su agua",
+   "s": "U",
+   "p": "Lechuga",
+   "pendiente": "No se muestra: se vende en Unimarc, aún no incluido"
   }
  },
  "SUPERS": [
