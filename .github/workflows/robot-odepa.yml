@@ -1,0 +1,25 @@
+name: Robot ODEPA
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['robot/**', '.github/workflows/robot-odepa.yml']
+permissions:
+  contents: write
+jobs:
+  robot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install openpyxl
+      - id: leer
+        run: python robot/robot.py
+      - name: Dejar propuesta para aprobar
+        if: steps.leer.outputs.nuevo == 'si'
+        run: |
+          git config user.name "robot"
+          git config user.email "robot@users.noreply.github.com"
+          git checkout -B propuesta
+          git add datos/odepa resumen.md
+          git commit -m "Propuesta: boletín nuevo de ODEPA"
+          git push -f origin propuesta
