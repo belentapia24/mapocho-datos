@@ -1,0 +1,103 @@
+{
+ "RAW": [
+  [
+   "Estero Plomito",
+   [],
+   "15 dic"
+  ],
+  [
+   "Estero Dolores",
+   [
+    "Sulfato 634,1 (límite 250)",
+    "Aluminio 31 (límite 5)",
+    "Cadmio 0,018 (límite 0,01)",
+    "Cobalto 0,286 (límite 0,05)",
+    "Cobre 10 (límite 0,2)",
+    "Manganeso 13,6 (límite 0,2)",
+    "Zinc 3,48 (límite 2)"
+   ],
+   "15 dic"
+  ],
+  [
+   "Plomito / Dolores",
+   [
+    "Aluminio 9,97 (límite 5)",
+    "Cobalto 0,093 (límite 0,05)",
+    "Cobre 3,26 (límite 0,2)",
+    "Manganeso 4,39 (límite 0,2)"
+   ],
+   "15 dic"
+  ],
+  [
+   "Confluencia La Disputada",
+   [
+    "pH 5,1 (mínimo 5,5)",
+    "Sulfato 852,3 (límite 250)",
+    "Aluminio 21,5 (límite 5)",
+    "Cadmio 0,017 (límite 0,01)",
+    "Cobalto 0,264 (límite 0,05)",
+    "Cobre 11,4 (límite 0,2)",
+    "Manganeso 12,8 (límite 0,2)",
+    "Zinc 3,09 (límite 2)"
+   ],
+   "15 dic"
+  ],
+  [
+   "San Francisco antes de Yerba Loca",
+   [
+    "Sulfato 370,7 (límite 250)",
+    "Aluminio 10,1 (límite 5)",
+    "Cobalto 0,11 (límite 0,05)",
+    "Cobre 4,92 (límite 0,2)",
+    "Manganeso 5,61 (límite 0,2)"
+   ],
+   "15 dic"
+  ],
+  [
+   "Estero Yerba Loca",
+   [
+    "Cobre 2,61 (límite 0,2)",
+    "Manganeso 0,525 (límite 0,2)"
+   ],
+   "15 dic"
+  ],
+  [
+   "Río Molina",
+   [],
+   "15 dic"
+  ],
+  [
+   "Mapocho en Los Almendros",
+   [
+    "Aluminio 8,35 (límite 5)",
+    "Cobre 1,38 (límite 0,2)",
+    "Hierro 5,12 (límite 5)",
+    "Manganeso 1,18 (límite 0,2)"
+   ],
+   "17 dic"
+  ],
+  [
+   "Mapocho tras el estero Hualtatas",
+   [
+    "Aluminio 5,86 (límite 5)",
+    "Cobre 0,913 (límite 0,2)",
+    "Manganeso 0,875 (límite 0,2)"
+   ],
+   "17 dic"
+  ],
+  [
+   "Estero Arrayán en La Montosa",
+   [],
+   "17 dic"
+  ],
+  [
+   "Canal Colina en compuerta Vargas",
+   [],
+   "17 dic"
+  ]
+ ],
+ "EMITIDO": {
+  "15 dic": "22 dic",
+  "17 dic": "22 dic"
+ }
+}

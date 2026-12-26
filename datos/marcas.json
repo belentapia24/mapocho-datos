@@ -1,0 +1,301 @@
+{
+ "MARCAS": {
+  "Proverde": {
+   "t": "ve",
+   "dec": 1,
+   "ok": 1,
+   "d": "Declara cultivar en Coquimbo, Valparaíso, La Araucanía y Los Lagos con pozos profundos",
+   "s": "JSL",
+   "p": "Apio|Betarraga cocida|Cebollín|Ensaladas y mix|Espinaca|Puerro|Repollo|Zanahoria|Zapallo",
+   "x": {
+    "Rúcula": "J",
+    "Berro": "J",
+    "Lechuga": "SL",
+    "Papa": "L",
+    "Choclo": "L"
+   }
+  },
+  "Pura Hoja": {
+   "t": "ve",
+   "dec": 1,
+   "ok": 1,
+   "d": "Declara producir en el Valle del Aconcagua con pozos profundos",
+   "s": "JS",
+   "p": "Lechuga"
+  },
+  "Agrosano": {
+   "t": "ve",
+   "dec": 1,
+   "d": "Declara no usar agua del Mapocho",
+   "s": "JL",
+   "p": "Albahaca|Apio|Brotes y diente de dragón|Cebollín|Ensaladas y mix|Espinaca|Rabanito|Repollo|Rúcula|Zanahoria"
+  },
+  "Huertos del Ranco": {
+   "t": "ve",
+   "ok": 1,
+   "d": "No declara sobre su agua. Opera en Río Bueno (Los Ríos)",
+   "s": "SL",
+   "p": "Brócoli|Espinaca|Lechuga|Papa|Repollitos de Bruselas"
+  },
+  "Agro Organics": {
+   "t": "ve",
+   "ok": 1,
+   "d": "No declara sobre su agua. Cultiva en San Vicente (O’Higgins)",
+   "s": "J",
+   "p": "Ají|Zapallo"
+  },
+  "Rocky": {
+   "t": "ve",
+   "dec": 1,
+   "ok": 1,
+   "d": "Declara cultivar en Ocoa (Hijuelas, Valparaíso) con agua de pozos profundos",
+   "s": "JSL",
+   "p": "Tomate cherry",
+   "u": "https://rocky.cl/"
+  },
+  "Sofruco": {
+   "t": "ve",
+   "ok": 1,
+   "d": "No declara sobre su agua. Dice cultivar en Peumo (O’Higgins)",
+   "s": "JL",
+   "p": "Naranja|Mandarina",
+   "u": "https://www.sofruco.com/nuestros-campos/"
+  },
+  "Plátano importado": {
+   "t": "ve",
+   "ok": 1,
+   "d": "Desde Ecuador. Revisa el país en la etiqueta",
+   "s": "JSL",
+   "p": "Plátano"
+  },
+  "Piña importada": {
+   "t": "ve",
+   "ok": 1,
+   "d": "Desde Ecuador. Revisa el país en la etiqueta",
+   "s": "L",
+   "p": "Piña"
+  },
+  "Genial": {
+   "t": "ve",
+   "dec": 1,
+   "d": "Declara cultivar en fundos propios en Buin, con aguas subterráneas del Maipo y pozos profundos",
+   "s": "JL",
+   "p": "Apio|Ensaladas y mix|Lechuga|Repollo|Zanahoria",
+   "x": {
+    "Cebolla": "JL"
+   }
+  },
+  "Propal": {
+   "t": "sd",
+   "d": "No declara sobre su agua. Solo informa que es palta chilena",
+   "s": "L",
+   "p": "Palta"
+  },
+  "Punto Azul": {
+   "t": "ve",
+   "ok": 1,
+   "d": "Distribuye Proverde y Pura Hoja. Su zanahoria baby es importada de EE. UU., según Jumbo",
+   "s": "J",
+   "p": "Zanahoria"
+  },
+  "De Coquimbo": {
+   "t": "ve",
+   "ok": 1,
+   "d": "Origen declarado por la tienda",
+   "s": "F",
+   "p": "Acelga|Apio|Brócoli|Zanahoria|Lechuga|Espinaca"
+  },
+  "De Lampa": {
+   "t": "am",
+   "d": "Región Metropolitana",
+   "s": "F",
+   "p": "Perejil|Cilantro"
+  },
+  "Cebolla morada de Lampa": {
+   "t": "am",
+   "d": "Región Metropolitana",
+   "s": "F",
+   "p": "Cebolla"
+  },
+  "De Calera de Tango": {
+   "t": "am",
+   "d": "Región Metropolitana",
+   "s": "F",
+   "p": "Rúcula"
+  },
+  "Cebolla de la Sexta Región": {
+   "t": "ve",
+   "ok": 1,
+   "d": "Origen declarado por la tienda",
+   "s": "F",
+   "p": "Cebolla"
+  },
+  "Vegus": {
+   "t": "am",
+   "d": "No declara sobre su agua. Región Metropolitana y Villarrica",
+   "s": "JL",
+   "p": "Acelga|Apio|Cebollín|Espinaca|Limón|Rúcula|Tomate cherry|Zanahoria"
+  },
+  "Agrolam": {
+   "t": "ve",
+   "dec": 1,
+   "d": "Declara regar con pozos profundos, sin bocatomas del Mapocho. Predios en Lampa y Colina",
+   "s": "JS",
+   "p": "Acelga|Albahaca|Berro|Espinaca|Kale|Perejil|Rúcula",
+   "x": {
+    "Ensaladas y mix": "J"
+   }
+  },
+  "Ecocultiva": {
+   "t": "ve",
+   "dec": 1,
+   "d": "Declara cultivar en Casablanca con pozo profundo (Instagram). Su web menciona Lampa",
+   "s": "JL",
+   "p": "Acelga|Cebollín|Ensaladas y mix|Puerro|Rúcula|Zanahoria|Zapallo"
+  },
+  "Fresh Cut": {
+   "t": "ve",
+   "dec": 1,
+   "d": "Declara tener 2 pozos profundos en Lampa y no usar agua del Mapocho",
+   "s": "JL",
+   "p": "Acelga|Albahaca|Ensaladas y mix|Espinaca|Kale|Lechuga|Rúcula"
+  },
+  "Más Vida": {
+   "t": "am",
+   "d": "Sin información sobre su agua. Región Metropolitana: Calera de Tango",
+   "s": "JL",
+   "p": "Endibia|Brotes de alfalfa"
+  },
+  "Huertorganic": {
+   "t": "am",
+   "d": "No declara sobre su agua. Región Metropolitana: Talagante",
+   "s": "L",
+   "p": ""
+  },
+  "Minuto Verde": {
+   "t": "sd",
+   "mix": 1,
+   "imp": [
+    "Espinaca congelada",
+    "Cebolla congelada",
+    "Pimentones congelados",
+    "Mango congelado"
+   ],
+   "d": "Tiene productos de Chile e importados. Si el envase dice otro país, es seguro comprar. Si dice Chile, evítalo: no declara sobre su agua.",
+   "s": "JSL",
+   "p": "",
+   "x": {
+    "Choclo congelado": "JSL",
+    "Arvejas congeladas": "JSL",
+    "Porotos verdes congelados": "JSL",
+    "Habas congeladas": "JSL",
+    "Porotos granados congelados": "JS",
+    "Cebolla congelada": "JSL",
+    "Pimentones congelados": "JS",
+    "Zapallo congelado": "JSL",
+    "Espinaca congelada": "J",
+    "Brócoli congelado": "J",
+    "Frutillas congeladas": "J",
+    "Frambuesas congeladas": "JS",
+    "Arándanos congelados": "JS",
+    "Mango congelado": "JL",
+    "Piña congelada": "J",
+    "Verduras congeladas": "JSL"
+   }
+  },
+  "Cuisine & Co": {
+   "t": "sd",
+   "mix": 1,
+   "imp": [
+    "Arvejas congeladas",
+    "Cebolla congelada",
+    "Zapallo congelado",
+    "Espinaca congelada",
+    "Porotos verdes congelados",
+    "Frambuesas congeladas",
+    "Mango congelado"
+   ],
+   "d": "Tiene productos de Chile e importados. Si el envase dice otro país, es seguro comprar. Si dice Chile, evítalo: no declara sobre su agua.",
+   "s": "JS",
+   "p": "",
+   "x": {
+    "Choclo congelado": "JS",
+    "Arvejas congeladas": "JS",
+    "Porotos verdes congelados": "J",
+    "Habas congeladas": "JS",
+    "Cebolla congelada": "JS",
+    "Zapallo congelado": "JS",
+    "Espinaca congelada": "JS",
+    "Frutillas congeladas": "JS",
+    "Frambuesas congeladas": "J",
+    "Arándanos congelados": "JS",
+    "Mango congelado": "J",
+    "Moras congeladas": "J",
+    "Verduras congeladas": "JS"
+   }
+  },
+  "Frutos del Maipo": {
+   "t": "ve",
+   "ok": 1,
+   "d": "Declara que sus productos vienen del Maule, Ñuble y Biobío. Parte de su catálogo es importado: revisa el país en el envase",
+   "s": "JL",
+   "p": "Frutillas congeladas|Porotos verdes congelados|Verduras congeladas",
+   "x": {
+    "Zapallo congelado": "L",
+    "Frambuesas congeladas": "JL",
+    "Arándanos congelados": "JL",
+    "Choclo congelado": "JL",
+    "Arvejas congeladas": "JL",
+    "Habas congeladas": "J",
+    "Porotos granados congelados": "JL",
+    "Cebolla congelada": "JL",
+    "Pimentones congelados": "JL"
+   }
+  },
+  "Sociedad Santa María": {
+   "t": "ve",
+   "ok": 1,
+   "d": "Fuera de la RM: La Cruz (Valparaíso), según su etiqueta. No encontramos declaración sobre su agua",
+   "s": "L",
+   "p": "Palta"
+  },
+  "Verde Aroma": {
+   "t": "ve",
+   "ok": 1,
+   "d": "Fuera de la RM: su empresa está en Molina (Maule). No declara sobre su agua",
+   "s": "JL",
+   "p": "Ají|Albahaca|Ciboulette|Cilantro|Menta|Orégano|Tomate cherry"
+  },
+  "Hortinorte": {
+   "t": "ve",
+   "dec": 1,
+   "ok": 1,
+   "d": "Declara regar con agua del río Elqui y pozos profundos (Instagram)",
+   "s": "L",
+   "p": "Apio|Brócoli|Coliflor|Lechuga|Repollo"
+  },
+  "Hortinorte (fruta)": {
+   "t": "ve",
+   "ok": 1,
+   "d": "Declara regar con agua del río Elqui (Instagram)",
+   "s": "L",
+   "p": "Chirimoya|Limón|Papaya"
+  },
+  "Dole": {
+   "t": "sd",
+   "d": "No declara sobre su agua. Sin dato de origen",
+   "s": "JL",
+   "p": "Ensaladas y mix|Zanahoria"
+  }
+ },
+ "SUPERS": [
+  "Jumbo",
+  "Santa Isabel",
+  "Lider"
+ ],
+ "SIN_MARCA": {
+  "Jumbo": "Frutas y verduras propias",
+  "Santa Isabel": "Frutas y verduras propias",
+  "Lider": "Multimarca"
+ }
+}
