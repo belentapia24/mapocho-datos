@@ -5,9 +5,10 @@
   "rioNoUsar": "No la uses para beber, cocinar ni lavar alimentos.",
   "rioLejos": "Tu comuna no toca este río. No está verificado si recibe agua por canales.",
   "sinPuntos": "No hay puntos en tu comuna.",
-  "riego": "Se abren todas las bocatomas de riego, informa el Gobierno. Sigue la restricción a la venta de lechugas regadas con agua del Mapocho.",
+  "riego": "Bocatomas de riego abiertas. La venta de lechugas sigue restringida solo en un predio de María Pinto. Gobierno de Chile, 26 dic 2026.",
   "medicionesAlto": "En Los Almendros, el 17 dic había aluminio, cobre, hierro y manganeso sobre lo permitido para riego. Aguas abajo, tras la junta con el estero Hualtatas, el 17 dic aluminio, cobre y manganeso superaban la norma de riego. Fuente: DGA.",
   "medicionesPunto": "No hay puntos en tu comuna. El punto del río más abajo está tras la junta con el estero Hualtatas (17 dic).",
-  "medicionesRio": "No hay mediciones en tu comuna. El punto del Mapocho más abajo está tras la junta con el estero Hualtatas: el 17 dic aluminio, cobre y manganeso superaban la norma de riego. Fuente: DGA."
+  "medicionesRio": "No hay mediciones en tu comuna. El punto del Mapocho más abajo está tras la junta con el estero Hualtatas: el 17 dic aluminio, cobre y manganeso superaban la norma de riego. Fuente: DGA.",
+  "riegoFicha": "Se levantó la restricción a la venta de lechugas. Sigue solo en un predio de María Pinto, donde una muestra tenía cobre elevado. Gobierno de Chile, 26 dic 2026."
  }
 }
