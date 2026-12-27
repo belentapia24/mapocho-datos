@@ -113,11 +113,11 @@ a.fila{align-items:center;padding-bottom:28px}
 i.ok,.ve>i{background:var(--ok)!important;color:#fff!important}i.mal{background:var(--mal)!important;color:#fff!important}i.ojo,.am>i{background:var(--ojo)!important;color:#2b1d00!important}
 .mv{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px;background:var(--s);border-radius:16px;padding:10px 12px;font-size:11px;color:var(--m)}.mv b{display:block;font-size:14px;color:var(--t)}
 .med>p{margin-top:8px;font-size:11px;color:var(--m)}
-.or li.info>i,.marca i.info{background:#eef0f6;color:#8b90ab}.po.info{background:#eef0f6;color:#4a5070}.or li>.po{margin-top:1px}
+.or li.info>i,.marca i.info{background:#dadeec;color:#333a5c}.po.info{background:#dadeec;color:#252b48}.or li>.po{margin-top:1px}
 .ct{min-height:100vh}
 .or{list-style:none;margin:0;padding:0}.or li{display:flex;gap:10px;padding:12px 0;border-top:1px solid #dde1ee;align-items:flex-start}
 .or li>div{flex:1;min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:4px}.or b{font-size:14px}.or li span{font-size:12px;line-height:1.45;color:var(--m)}
-.marca{display:flex;gap:12px;align-items:center}.marca>div{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}.marca span{font-size:12px;color:var(--m);line-height:1.4}
+.marca{display:flex;gap:12px;align-items:flex-start}.marca>div{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}.marca span{font-size:12px;color:var(--m);line-height:1.4}
 .nota{font-size:13px;line-height:1.5}.abajo h2{font-size:16px}.abajo p{padding:6px 0}.abajo a{color:var(--a);font-weight:600}
 .menu{position:relative;display:flex;flex-direction:column;gap:4px;font-size:12px;font-weight:600}
 .menu-b{display:flex;justify-content:space-between;align-items:center;min-height:48px;border:0;border-radius:999px;background:#fff;color:var(--t);padding:0 18px;font-size:14px;font-weight:600}
@@ -370,7 +370,7 @@ function claveRegion(r) { return r === 'M' || r === 'V' ? r : prepararRegion(r);
 function embotelladaHTML() {
   const grupo = (t, titulo) => '<h3>' + titulo + '</h3>' + DATOS.AGUAS.filter((m) => m[0] === t).map(([, n, origen, f, url]) => '<div class="card marca"><i class="' + (t === 've' ? 'ok' : 'info') + '">' + (t === 've' ? '✓' : '?') + '</i><div><b>' + esc(n) + '</b><span>' + esc(origen) + '</span><span>Fuente: ' + link(f, url) + '</span></div>' + pill(t === 've' ? 'ok' : 'info', t === 've' ? 'Validada' : 'No validada') + '</div>').join('');
   return '<p class="mini">' + esc(DATOS.TEXTOS.notaEmbotellada) + ' ' + link(...DATOS.TEXTOS.minsalAguas) + '</p>' +
-    grupo('ve', 'Origen fuera de la RM') + grupo('am', 'Consultar origen') + '<p class="fte">Origen según lo publicado por cada fuente, revisado el ' + DATOS.TEXTOS.fechaAguas + '. No es un análisis del agua. Revisa la etiqueta. La lista puede estar incompleta.</p>';
+    grupo('ve', 'Origen fuera de la RM') + grupo('am', 'Sin origen validado') + '<p class="fte">Origen según lo publicado por cada fuente, revisado el ' + DATOS.TEXTOS.fechaAguas + '. No es un análisis del agua. Revisa la etiqueta. La lista puede estar incompleta.</p>';
 }
 function alimentos(tab) {
   const ops = [['M', 'Región Metropolitana'], ['V', 'Región de Valparaíso'], ...Object.keys(COMUNAS).filter((r) => !/Metropolitana|Valpara|Insular/.test(r)).map((r) => [r, nombreRegion(r)])];
