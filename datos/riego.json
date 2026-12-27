@@ -1,0 +1,423 @@
+{
+ "RIEGO": {
+  "titulo": "Las 19 bocatomas reabrieron",
+  "texto": "El Gobierno lo ordenó el 25 dic. Las mediciones de abajo no son de hoy.",
+  "estado_al": "26 dic 2026",
+  "fuentes": [
+   [
+    "Gobierno de Chile",
+    "https://www.gob.cl/reportemapocho/"
+   ],
+   [
+    "El Mostrador, 26 dic",
+    "https://www.elmostrador.cl/noticias/pais/2026/12/26/mapocho-gobierno-levanta-restriccion-a-lechugas-y-advierte-que-los-bronces-esta-lejos-de-reabrir/"
+   ]
+  ],
+  "puntos": [
+   {
+    "nombre": "San Enrique",
+    "detalle": "Río Mapocho",
+    "muestreo": "25 dic 2026, 19:00",
+    "filas": [
+     {
+      "elemento": "Manganeso",
+      "desc": "Metal del suelo y la minería",
+      "estado": "No cumple",
+      "medido": "0,601 mg/L",
+      "limite_titulo": "Límite",
+      "limite": "bajo 0,6 mg/L",
+      "nota": "Para captar debe mantenerse bajo el límite."
+     }
+    ],
+    "fuentes": [
+     [
+      "SISS, en Reporte Mapocho",
+      "https://www.gob.cl/reportemapocho/"
+     ]
+    ],
+    "fuente_texto": "Fuente: SISS, en Reporte Mapocho"
+   },
+   {
+    "nombre": "Las Mercedes",
+    "detalle": "Tabla del gobernador",
+    "muestreo": "23 dic 2026",
+    "filas": [
+     {
+      "elemento": "Manganeso",
+      "desc": "Metal del suelo y la minería",
+      "estado": "No cumple",
+      "medido": "0,564 mg/L",
+      "limite_titulo": "Norma permite",
+      "limite": "hasta 0,20 mg/L",
+      "nota": "2,8 veces el máximo permitido."
+     },
+     {
+      "elemento": "Cobre",
+      "desc": "Metal ligado a la minería",
+      "estado": "No cumple",
+      "medido": "0,458 mg/L",
+      "limite_titulo": "Norma permite",
+      "limite": "hasta 0,20 mg/L",
+      "nota": "2,3 veces el máximo permitido."
+     }
+    ],
+    "fuentes": [
+     [
+      "The Clinic",
+      "https://www.theclinic.cl/2026/12/24/canales-las-mercedes-y-lo-aguirre-duplicaron-su-limite-de-cobre-y-manganeso-para-riego-y-complica-apertura-de-bocatomas/"
+     ]
+    ],
+    "fuente_texto": "Fuente: The Clinic"
+   },
+   {
+    "nombre": "Lo Aguirre",
+    "detalle": "Tabla del gobernador",
+    "muestreo": "23 dic 2026",
+    "filas": [
+     {
+      "elemento": "Manganeso",
+      "desc": "Metal del suelo y la minería",
+      "estado": "No cumple",
+      "medido": "0,422 mg/L",
+      "limite_titulo": "Norma permite",
+      "limite": "hasta 0,20 mg/L",
+      "nota": "2,1 veces el máximo permitido."
+     },
+     {
+      "elemento": "Cobre",
+      "desc": "Metal ligado a la minería",
+      "estado": "No cumple",
+      "medido": "0,308 mg/L",
+      "limite_titulo": "Norma permite",
+      "limite": "hasta 0,20 mg/L",
+      "nota": "1,5 veces el máximo permitido."
+     }
+    ],
+    "fuentes": [
+     [
+      "The Clinic",
+      "https://www.theclinic.cl/2026/12/24/canales-las-mercedes-y-lo-aguirre-duplicaron-su-limite-de-cobre-y-manganeso-para-riego-y-complica-apertura-de-bocatomas/"
+     ]
+    ],
+    "fuente_texto": "Fuente: The Clinic"
+   },
+   {
+    "nombre": "Mallarauco",
+    "detalle": "Tabla del gobernador",
+    "muestreo": "23 dic 2026",
+    "filas": [
+     {
+      "elemento": "Sulfato",
+      "desc": "Sal que viene de rocas y faenas mineras",
+      "estado": "No cumple",
+      "medido": "330 mg/L",
+      "limite_titulo": "Norma permite",
+      "limite": "hasta 250 mg/L",
+      "nota": "1,3 veces el máximo permitido."
+     }
+    ],
+    "fuentes": [
+     [
+      "The Clinic",
+      "https://www.theclinic.cl/2026/12/24/canales-las-mercedes-y-lo-aguirre-duplicaron-su-limite-de-cobre-y-manganeso-para-riego-y-complica-apertura-de-bocatomas/"
+     ]
+    ],
+    "fuente_texto": "Fuente: The Clinic"
+   },
+   {
+    "nombre": "Esperanza Bajo",
+    "detalle": "Reporte Mapocho",
+    "muestreo": "22 dic 2026",
+    "filas": [
+     {
+      "elemento": "Manganeso",
+      "desc": "Metal del suelo y la minería",
+      "estado": "No cumple",
+      "medido": "3,26 mg/L",
+      "limite_titulo": "Norma permite",
+      "limite": "hasta 0,20 mg/L",
+      "nota": "16 veces el máximo permitido."
+     }
+    ],
+    "fuentes": [
+     [
+      "Tu Diario Huánuco",
+      "https://tudiariohuanuco.pe/internacional/rio-mapocho-los-bronces-anglo-american-preguntas-crisis-minera-chile/"
+     ]
+    ],
+    "fuente_texto": "Fuente: citado por Tu Diario Huánuco"
+   },
+   {
+    "nombre": "Romero",
+    "detalle": "Informe DGA 408/26",
+    "muestreo": "9 dic 2026",
+    "filas": [
+     {
+      "elemento": "Manganeso",
+      "desc": "Metal del suelo y la minería",
+      "estado": "No cumple",
+      "medido": "1,19 mg/L",
+      "limite_titulo": "Norma permite",
+      "limite": "hasta 0,20 mg/L",
+      "nota": "5,9 veces el máximo permitido."
+     },
+     {
+      "elemento": "Cobre",
+      "desc": "Metal ligado a la minería",
+      "estado": "No cumple",
+      "medido": "0,62 mg/L",
+      "limite_titulo": "Norma permite",
+      "limite": "hasta 0,20 mg/L",
+      "nota": "3,1 veces el máximo permitido."
+     }
+    ],
+    "fuentes": [
+     [
+      "DGA",
+      "https://sniaqa.mop.gob.cl/informes-laboratorio-ambiental/"
+     ],
+     [
+      "aguadelmapocho",
+      "https://aguadelmapocho.com/canales_dga.csv"
+     ]
+    ],
+    "fuente_texto": "Fuente: DGA, vía aguadelmapocho (no oficial)"
+   },
+   {
+    "nombre": "El Paico",
+    "detalle": "Informe DGA 408/26",
+    "muestreo": "9 dic 2026",
+    "filas": [
+     {
+      "elemento": "Manganeso",
+      "desc": "Metal del suelo y la minería",
+      "estado": "No cumple",
+      "medido": "1,13 mg/L",
+      "limite_titulo": "Norma permite",
+      "limite": "hasta 0,20 mg/L",
+      "nota": "5,6 veces el máximo permitido."
+     },
+     {
+      "elemento": "Cobre",
+      "desc": "Metal ligado a la minería",
+      "estado": "No cumple",
+      "medido": "0,60 mg/L",
+      "limite_titulo": "Norma permite",
+      "limite": "hasta 0,20 mg/L",
+      "nota": "3,0 veces el máximo permitido."
+     }
+    ],
+    "fuentes": [
+     [
+      "DGA",
+      "https://sniaqa.mop.gob.cl/informes-laboratorio-ambiental/"
+     ],
+     [
+      "aguadelmapocho",
+      "https://aguadelmapocho.com/canales_dga.csv"
+     ]
+    ],
+    "fuente_texto": "Fuente: DGA, vía aguadelmapocho (no oficial)"
+   },
+   {
+    "nombre": "San Miguel",
+    "detalle": "Informe DGA 408/26",
+    "muestreo": "9 dic 2026",
+    "filas": [
+     {
+      "elemento": "Manganeso",
+      "desc": "Metal del suelo y la minería",
+      "estado": "No cumple",
+      "medido": "1,05 mg/L",
+      "limite_titulo": "Norma permite",
+      "limite": "hasta 0,20 mg/L",
+      "nota": "5,2 veces el máximo permitido."
+     },
+     {
+      "elemento": "Cobre",
+      "desc": "Metal ligado a la minería",
+      "estado": "No cumple",
+      "medido": "0,53 mg/L",
+      "limite_titulo": "Norma permite",
+      "limite": "hasta 0,20 mg/L",
+      "nota": "2,6 veces el máximo permitido."
+     }
+    ],
+    "fuentes": [
+     [
+      "DGA",
+      "https://sniaqa.mop.gob.cl/informes-laboratorio-ambiental/"
+     ],
+     [
+      "aguadelmapocho",
+      "https://aguadelmapocho.com/canales_dga.csv"
+     ]
+    ],
+    "fuente_texto": "Fuente: DGA, vía aguadelmapocho (no oficial)"
+   },
+   {
+    "nombre": "Chiñihue",
+    "detalle": "Informe DGA 408/26",
+    "muestreo": "9 dic 2026",
+    "filas": [
+     {
+      "elemento": "Manganeso",
+      "desc": "Metal del suelo y la minería",
+      "estado": "No cumple",
+      "medido": "0,41 mg/L",
+      "limite_titulo": "Norma permite",
+      "limite": "hasta 0,20 mg/L",
+      "nota": "2,0 veces el máximo permitido."
+     }
+    ],
+    "fuentes": [
+     [
+      "DGA",
+      "https://sniaqa.mop.gob.cl/informes-laboratorio-ambiental/"
+     ],
+     [
+      "aguadelmapocho",
+      "https://aguadelmapocho.com/canales_dga.csv"
+     ]
+    ],
+    "fuente_texto": "Fuente: DGA, vía aguadelmapocho (no oficial)"
+   },
+   {
+    "nombre": "La Manresa",
+    "detalle": "Informe DGA 408/26",
+    "muestreo": "9 dic 2026",
+    "filas": [
+     {
+      "elemento": "Manganeso y cobre",
+      "desc": "",
+      "estado": "Cumple",
+      "medido": "0,16 y 0,03 mg/L",
+      "limite_titulo": "Norma permite",
+      "limite": "hasta 0,20 mg/L",
+      "nota": ""
+     }
+    ],
+    "fuentes": [
+     [
+      "DGA",
+      "https://sniaqa.mop.gob.cl/informes-laboratorio-ambiental/"
+     ],
+     [
+      "aguadelmapocho",
+      "https://aguadelmapocho.com/canales_dga.csv"
+     ]
+    ],
+    "fuente_texto": "Fuente: DGA, vía aguadelmapocho (no oficial)"
+   },
+   {
+    "nombre": "Bombilla",
+    "detalle": "Informe DGA 407/26",
+    "muestreo": "7 dic 2026",
+    "filas": [
+     {
+      "elemento": "Manganeso",
+      "desc": "Metal del suelo y la minería",
+      "estado": "No cumple",
+      "medido": "3,87 mg/L",
+      "limite_titulo": "Norma permite",
+      "limite": "hasta 0,20 mg/L",
+      "nota": "19 veces el máximo permitido."
+     },
+     {
+      "elemento": "Cobre",
+      "desc": "Metal ligado a la minería",
+      "estado": "No cumple",
+      "medido": "2,11 mg/L",
+      "limite_titulo": "Norma permite",
+      "limite": "hasta 0,20 mg/L",
+      "nota": "11 veces el máximo permitido."
+     }
+    ],
+    "fuentes": [
+     [
+      "DGA",
+      "https://sniaqa.mop.gob.cl/informes-laboratorio-ambiental/"
+     ],
+     [
+      "aguadelmapocho",
+      "https://aguadelmapocho.com/canales_dga.csv"
+     ]
+    ],
+    "fuente_texto": "Fuente: DGA, vía aguadelmapocho (no oficial)"
+   },
+   {
+    "nombre": "Esperanza Alto",
+    "detalle": "Informe DGA 407/26",
+    "muestreo": "7 dic 2026",
+    "filas": [
+     {
+      "elemento": "Manganeso",
+      "desc": "Metal del suelo y la minería",
+      "estado": "No cumple",
+      "medido": "2,37 mg/L",
+      "limite_titulo": "Norma permite",
+      "limite": "hasta 0,20 mg/L",
+      "nota": "12 veces el máximo permitido."
+     },
+     {
+      "elemento": "Cobre",
+      "desc": "Metal ligado a la minería",
+      "estado": "No cumple",
+      "medido": "1,46 mg/L",
+      "limite_titulo": "Norma permite",
+      "limite": "hasta 0,20 mg/L",
+      "nota": "7,3 veces el máximo permitido."
+     }
+    ],
+    "fuentes": [
+     [
+      "DGA",
+      "https://sniaqa.mop.gob.cl/informes-laboratorio-ambiental/"
+     ],
+     [
+      "aguadelmapocho",
+      "https://aguadelmapocho.com/canales_dga.csv"
+     ]
+    ],
+    "fuente_texto": "Fuente: DGA, vía aguadelmapocho (no oficial)"
+   },
+   {
+    "nombre": "Santa Cruz y Castillo",
+    "detalle": "Informe DGA 407/26 · son 2 de las 19",
+    "muestreo": "7 dic 2026",
+    "filas": [
+     {
+      "elemento": "Manganeso",
+      "desc": "Metal del suelo y la minería",
+      "estado": "No cumple",
+      "medido": "2,03 mg/L",
+      "limite_titulo": "Norma permite",
+      "limite": "hasta 0,20 mg/L",
+      "nota": "10 veces el máximo permitido."
+     },
+     {
+      "elemento": "Cobre",
+      "desc": "Metal ligado a la minería",
+      "estado": "No cumple",
+      "medido": "0,88 mg/L",
+      "limite_titulo": "Norma permite",
+      "limite": "hasta 0,20 mg/L",
+      "nota": "4,4 veces el máximo permitido."
+     }
+    ],
+    "fuentes": [
+     [
+      "DGA",
+      "https://sniaqa.mop.gob.cl/informes-laboratorio-ambiental/"
+     ],
+     [
+      "aguadelmapocho",
+      "https://aguadelmapocho.com/canales_dga.csv"
+     ]
+    ],
+    "fuente_texto": "Fuente: DGA, vía aguadelmapocho (no oficial)"
+   }
+  ],
+  "sin_datos": "La Dehesa · El Bollo · Vitacura · Unidos · Lo Chacón · Pelvín"
+ }
+}

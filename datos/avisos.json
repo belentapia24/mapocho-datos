@@ -9,6 +9,41 @@
   "medicionesAlto": "En Los Almendros, el 17 dic había aluminio, cobre, hierro y manganeso sobre lo permitido para riego. Aguas abajo, tras la junta con el estero Hualtatas, el 17 dic aluminio, cobre y manganeso superaban la norma de riego. Fuente: DGA.",
   "medicionesPunto": "No hay puntos en tu comuna. El punto del río más abajo está tras la junta con el estero Hualtatas (17 dic).",
   "medicionesRio": "No hay mediciones en tu comuna. El punto del Mapocho más abajo está tras la junta con el estero Hualtatas: el 17 dic aluminio, cobre y manganeso superaban la norma de riego. Fuente: DGA.",
-  "riegoFicha": "Se levantó la restricción a la venta de lechugas. Sigue solo en un predio de María Pinto, donde una muestra tenía cobre elevado. Gobierno de Chile, 26 dic 2026."
+  "riegoFicha": "Se levantó la restricción a la venta de lechugas. Sigue solo en un predio de María Pinto, donde una muestra tenía cobre elevado. Gobierno de Chile, 26 dic 2026.",
+  "fechaMarcas": "23 dic 2026",
+  "fechaAguas": "24 dic 2026",
+  "minsalAguas": [
+   "Minsal, 21 dic 2026",
+   "https://www.pauta.cl/actualidad/2026/12/21/crisis-del-rio-mapocho-minsal-aclara-que-el-agua-potable-es-segura-y-descarta-restricciones-de-alimentos.html"
+  ],
+  "picosMinsal": [
+   "27 nov",
+   "11 dic",
+   "14 dic"
+  ],
+  "muestreosRio": "2026",
+  "notaMercado": {
+   "Comercializadora Limarí": "Dato del 23 dic"
+  },
+  "alertaRio": "Ni para beber, cocinar o lavar alimentos. DGA, muestreos de diciembre 2026.",
+  "notaRio": "Dirección General de Aguas. Se compara con la norma de riego NCh1333. No dice cómo está hoy ni que sea apta para beber. Sin dato de mercurio.",
+  "notaEmbotellada": "Se ha declarado que no es necesario comprar agua embotellada, pero si prefieres hacerlo, esta es la información de las marcas.",
+  "resumenMaipo": "Manganeso sobre la norma de riego (preliminar).",
+  "fuenteOdepa": [
+   "Ir a odepa.gob.cl",
+   "https://www.odepa.gob.cl"
+  ],
+  "fuenteSISS": [
+   "Informe oficial SISS",
+   "https://www.siss.gob.cl/589/w3-article-24075.html"
+  ],
+  "fuenteMinsal": [
+   "Informe oficial Minsal",
+   "https://www.minsal.cl/informedecalidaddelaguapotable/"
+  ],
+  "fuenteDGA": [
+   "DGA",
+   "https://sniaqa.mop.gob.cl/informes-laboratorio-ambiental/"
+  ]
  }
 }

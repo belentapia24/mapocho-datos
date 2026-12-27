@@ -41,5 +41,27 @@
   "V": [
    "La Calera"
   ]
+ },
+ "DESTACADOS": {
+  "M": [
+   "Cereza",
+   "Palta",
+   "Limón",
+   "Nectarín",
+   "Tomate",
+   "Mango",
+   "Cebolla",
+   "Papa"
+  ],
+  "V": [
+   "Cereza",
+   "Durazno",
+   "Tomate",
+   "Cebolla",
+   "Nectarín",
+   "Lechuga",
+   "Papa",
+   "Sandía"
+  ]
  }
 }

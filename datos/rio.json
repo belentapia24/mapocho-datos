@@ -99,5 +99,33 @@
  "EMITIDO": {
   "15 dic": "22 dic",
   "17 dic": "22 dic"
+ },
+ "INFORMES": {
+  "Mapocho en Los Almendros": [
+   "Informe DGA 423/26 (PDF)",
+   "https://sniaqa.mop.gob.cl/informes-laboratorio-ambiental/api/informes/Informe%20de%20ensayo%20423-26.pdf"
+  ],
+  "Mapocho tras el estero Hualtatas": [
+   "Informe DGA 424/26 (PDF)",
+   "https://sniaqa.mop.gob.cl/informes-laboratorio-ambiental/api/informes/Informe%20de%20ensayo%20424-26.pdf"
+  ],
+  "Estero Arrayán en La Montosa": [
+   "Informe DGA 424/26 (PDF)",
+   "https://sniaqa.mop.gob.cl/informes-laboratorio-ambiental/api/informes/Informe%20de%20ensayo%20424-26.pdf"
+  ],
+  "Canal Colina en compuerta Vargas": [
+   "Informe DGA 424/26 (PDF)",
+   "https://sniaqa.mop.gob.cl/informes-laboratorio-ambiental/api/informes/Informe%20de%20ensayo%20424-26.pdf"
+  ]
+ },
+ "INFORME_COMUNA": {
+  "alto": [
+   "Informe DGA 423/26 (PDF)",
+   "https://sniaqa.mop.gob.cl/informes-laboratorio-ambiental/api/informes/Informe%20de%20ensayo%20423-26.pdf"
+  ],
+  "rio": [
+   "Informe DGA 424/26 (PDF)",
+   "https://sniaqa.mop.gob.cl/informes-laboratorio-ambiental/api/informes/Informe%20de%20ensayo%20424-26.pdf"
+  ]
  }
 }
