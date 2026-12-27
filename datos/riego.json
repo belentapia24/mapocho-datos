@@ -1,7 +1,7 @@
 {
  "RIEGO": {
   "titulo": "Las 19 bocatomas reabrieron",
-  "texto": "El Gobierno lo ordenó el 25 dic. Las mediciones de abajo no son de hoy.",
+  "texto": "El Gobierno lo ordenó el 25 dic. Cada medición lleva su fecha.",
   "estado_al": "26 dic 2026",
   "fuentes": [
    [
@@ -17,16 +17,16 @@
    {
     "nombre": "San Enrique",
     "detalle": "Río Mapocho",
-    "muestreo": "25 dic 2026, 19:00",
+    "muestreo": "27 dic 2026",
     "filas": [
      {
       "elemento": "Manganeso",
       "desc": "Metal del suelo y la minería",
-      "estado": "No cumple",
-      "medido": "0,601 mg/L",
+      "estado": "Cumple",
+      "medido": "0,470 mg/L",
       "limite_titulo": "Límite",
       "limite": "bajo 0,6 mg/L",
-      "nota": "Para captar debe mantenerse bajo el límite."
+      "nota": "Es un dato del día. Para captar debe mantenerse así de forma sostenida."
      }
     ],
     "fuentes": [
