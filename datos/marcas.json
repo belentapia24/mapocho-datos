@@ -367,6 +367,46 @@
    "p": "Papa",
    "mostrar": "sí",
    "fuente": "Foto de la etiqueta tomada por Belén en Jumbo, 27 dic 2026"
+  },
+  "Pangalillo": {
+   "t": "am",
+   "d": "Región Metropolitana: Mallarauco (Melipilla). No encontramos declaración sobre su agua",
+   "s": "J",
+   "p": "Limón",
+   "mostrar": "sí",
+   "fuente": "pangalillo.cl; revisado el 27 dic 2026; vista en Jumbo por Belén"
+  },
+  "Champiñones Abrantes": {
+   "t": "am",
+   "d": "Región Metropolitana: Paine. No encontramos declaración sobre su agua",
+   "s": "J",
+   "p": "Champiñón",
+   "mostrar": "sí",
+   "fuente": "Reporte Minero, ene 2025; revisado el 27 dic 2026; vista en Jumbo por Belén"
+  },
+  "Setas del Huerto": {
+   "t": "am",
+   "d": "Región Metropolitana: Paine. No encontramos declaración sobre su agua",
+   "s": "J",
+   "p": "Champiñón",
+   "mostrar": "sí",
+   "fuente": "setasdelhuerto.cl; revisado el 27 dic 2026; vista en Jumbo por Belén"
+  },
+  "Huertos Carolina": {
+   "t": "am",
+   "d": "Cultiva en la RM y en Coquimbo, según un reportaje antiguo. Revisa el origen en el envase",
+   "s": "J",
+   "p": "Zanahoria",
+   "mostrar": "sí",
+   "fuente": "Redagrícola (reportaje antiguo) y huertoscarolina.cl; revisado el 27 dic 2026; vista en Jumbo por Belén"
+  },
+  "Huer-top": {
+   "t": "sd",
+   "d": "No encontramos dónde se cultiva ni de dónde viene su agua",
+   "s": "J",
+   "p": "Acelga",
+   "mostrar": "sí",
+   "fuente": "Sin fuente sobre su cultivo; revisado el 27 dic 2026; vista en Jumbo por Belén"
   }
  },
  "SUPERS": [
