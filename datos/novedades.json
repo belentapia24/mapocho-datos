@@ -21,6 +21,27 @@
    "fuente": "El Mostrador",
    "url": "https://www.elmostrador.cl/noticias/pais/2026/12/27/manifestantes-exigen-el-cierre-de-los-bronces-en-nueva-jornada-de-protestas-por-el-mapocho",
    "fecha": "2026-12-27"
+  },
+  {
+   "tema": "Los Bronces",
+   "texto": "La SMA extendió la paralización hasta el 15 de enero de 2027.",
+   "fuente": "BioBioChile",
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/26/sma-extiende-paralizacion-de-los-bronces-hasta-el-15-de-enero-la-empresa-no-ha-dado-las-garantias.shtml",
+   "fecha": "2026-12-26"
+  },
+  {
+   "tema": "Río Mapocho",
+   "texto": "Manganeso en San Enrique: 0,470 mg/L. El límite para captar es bajo 0,6.",
+   "fuente": "SISS, en Reporte Mapocho",
+   "url": "https://www.gob.cl/reportemapocho/",
+   "fecha": "2026-12-27"
+  },
+  {
+   "tema": "Lechugas",
+   "texto": "Se levantó la restricción a las lechugas, salvo en un predio de María Pinto.",
+   "fuente": "El Mostrador",
+   "url": "https://www.elmostrador.cl/noticias/pais/2026/12/26/mapocho-gobierno-levanta-restriccion-a-lechugas-y-advierte-que-los-bronces-esta-lejos-de-reabrir/",
+   "fecha": "2026-12-26"
   }
  ]
 }
