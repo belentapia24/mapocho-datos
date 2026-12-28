@@ -1,19 +1,26 @@
 {
- "fecha": "2026-12-27",
+ "fecha": "2026-12-28",
  "items": [
   {
-   "tema": "Los Bronces",
-   "texto": "Gobierno: sin nuevas descargas en las últimas 24 horas, al domingo.",
+   "tema": "Río Mapocho",
+   "texto": "Manganeso en San Enrique: 0,391 mg/L, por primera vez bajo 0,4.",
    "fuente": "BioBioChile",
-   "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/27/gobierno-por-los-bronces-no-hay-nuevas-descargas-y-agua-continua-siendo-segura-desde-el-dia-1.shtml",
-   "fecha": "2026-12-27"
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/28/gobierno-dice-que-riesgo-de-racionamiento-de-agua-por-los-bronces-ha-bajado-a-su-minima-expresion.shtml",
+   "fecha": "2026-12-28"
   },
   {
-   "tema": "Deshielo",
-   "texto": "Gobierno: piscinas de emergencia al 60% y menos deshielo que el sábado.",
-   "fuente": "BioBioChile",
-   "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/27/gobierno-por-los-bronces-no-hay-nuevas-descargas-y-agua-continua-siendo-segura-desde-el-dia-1.shtml",
-   "fecha": "2026-12-27"
+   "tema": "Alimentos",
+   "texto": "Ministra de Salud: alimentos cosechados en la RM son seguros.",
+   "fuente": "La Tribuna",
+   "url": "https://www.latribuna.cl/salud/2026/12/28/ministra-de-salud-asegura-que-alimentos-cosechados-en-la-region-metropolitana-son-seguros-tras-derrame-en-los-bronces.html",
+   "fecha": "2026-12-28"
+  },
+  {
+   "tema": "Riego",
+   "texto": "OLCA pide a la Corte suspender el riego. El Gobierno dice que es seguro.",
+   "fuente": "Pressenza",
+   "url": "https://www.pressenza.com/es/2026/12/olca-presenta-recurso-de-proteccion-por-reabrir-las-bocatomas-del-mapocho/",
+   "fecha": "2026-12-28"
   },
   {
    "tema": "Marchas",
@@ -28,13 +35,6 @@
    "fuente": "BioBioChile",
    "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/26/sma-extiende-paralizacion-de-los-bronces-hasta-el-15-de-enero-la-empresa-no-ha-dado-las-garantias.shtml",
    "fecha": "2026-12-26"
-  },
-  {
-   "tema": "Río Mapocho",
-   "texto": "Manganeso en San Enrique: 0,470 mg/L. El límite para captar es bajo 0,6.",
-   "fuente": "SISS, en Reporte Mapocho",
-   "url": "https://www.gob.cl/reportemapocho/",
-   "fecha": "2026-12-27"
   },
   {
    "tema": "Lechugas",
