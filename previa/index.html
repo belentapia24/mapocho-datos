@@ -109,7 +109,7 @@ a.fila{align-items:center;padding-bottom:28px}
 .med{border-top:1px solid #dde1ee;padding:12px 0}.lv>.med{border:0;border-radius:24px;padding:16px;margin-top:12px;box-shadow:0 8px 22px rgba(16,108,249,.11)}
 .lv{display:flex;flex-direction:column}.lv>.mini,.lv>.fte{margin-top:10px}
 .mh{display:flex;align-items:center;gap:12px}.mh>div{flex:1;min-width:0}.mh b{display:block;font-size:15px}.mh span{font-size:12px;color:var(--m)}
-.mh i,.marca i,.or i{width:40px;height:40px;flex:none;border-radius:50%;display:flex;align-items:center;justify-content:center;font-style:normal;font-weight:700;background:var(--s);color:var(--a)}
+.mh i,.marca i,.or i{width:24px;height:24px;font-size:12px;flex:none;border-radius:50%;display:flex;align-items:center;justify-content:center;font-style:normal;font-weight:700;background:var(--s);color:var(--a)}
 i.ok,.ve>i{background:var(--ok)!important;color:#fff!important}i.mal{background:var(--mal)!important;color:#fff!important}i.ojo,.am>i{background:var(--ojo)!important;color:#2b1d00!important}
 .mv{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px;background:var(--s);border-radius:16px;padding:10px 12px;font-size:11px;color:var(--m)}.mv b{display:block;font-size:14px;color:var(--t)}
 .med>p{margin-top:8px;font-size:11px;color:var(--m)}
@@ -178,6 +178,10 @@ details[open]::details-content{opacity:1;block-size:auto}
 .deck.n3:has(#n2:checked) .c1{animation:sale .75s cubic-bezier(.45,.05,.25,1)}
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+.or li b,.marca b,.mh b{line-height:20px}
+.mh{align-items:flex-start}.mh i,.marca i,.or i{margin-top:-2px}
+.or li>.po,.marca>.po,.mh>.po{margin-top:-2px;padding-top:4px;padding-bottom:4px;line-height:16px}
+.marca span .fl{display:inline}
 </style></head><body>
 <div id="app"><div id="panel"><div class="top"><div class="fila1"><img id="marca" alt="Mapocho en crisis"><button id="compartir">Compartir</button></div></div><main id="vista"></main></div><nav id="nav" aria-label="Secciones"></nav><div id="mapbox"><div id="map"></div><details class="ley"><summary>Leyenda</summary><ul></ul></details></div></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
