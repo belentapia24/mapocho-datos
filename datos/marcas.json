@@ -358,6 +358,15 @@
    "u_oculto": "https://dosmarias.cl/",
    "mostrar": "sí",
    "fuente": "Web de la agrícola (dosmarias.cl), 27 dic 2026; etiqueta vista en Jumbo"
+  },
+  "Agrocomercial del Sur": {
+   "t": "ve",
+   "ok": 1,
+   "d": "Envasada en Labranza, Temuco, según su etiqueta. No encontramos declaración sobre su agua",
+   "s": "J",
+   "p": "Papa",
+   "mostrar": "sí",
+   "fuente": "Foto de la etiqueta tomada por Belén en Jumbo, 27 dic 2026"
   }
  },
  "SUPERS": [
