@@ -56,7 +56,7 @@
    "d": "Declara cultivar en Ocoa (Hijuelas, Valparaíso) con agua de pozos profundos",
    "s": "JSL",
    "p": "Tomate cherry",
-   "u": "https://rocky.cl/",
+   "u_oculto": "https://rocky.cl/",
    "mostrar": "sí"
   },
   "Sofruco": {
@@ -65,7 +65,7 @@
    "d": "No declara sobre su agua. Dice cultivar en Peumo (O’Higgins)",
    "s": "JL",
    "p": "Naranja|Mandarina",
-   "u": "https://www.sofruco.com/nuestros-campos/",
+   "u_oculto": "https://www.sofruco.com/nuestros-campos/",
    "mostrar": "sí"
   },
   "Plátano importado": {
@@ -349,7 +349,7 @@
    "d": "No declara sobre su agua. Opera en Pan de Azúcar (Coquimbo)",
    "s": "J",
    "p": "Lechuga",
-   "u": "https://dosmarias.cl/",
+   "u_oculto": "https://dosmarias.cl/",
    "mostrar": "sí",
    "fuente": "Web de la agrícola (dosmarias.cl), 27 dic 2026; etiqueta vista en Jumbo"
   }
