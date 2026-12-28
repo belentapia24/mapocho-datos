@@ -240,6 +240,18 @@ function sinFerias(region) {
   const k = 'S ' + region; FOOD[k] = {}; LOC[k] = []; TOP[k] = TOP.M; return k;
 }
 
+// Orígenes de los últimos 7 días que ya no aparecen hoy, con su última fecha
+function antes(region, producto, local, hoy) {
+  const ya = new Set(hoy.map((o) => lugar(o)[0])), visto = new Map();
+  const vale = (d) => (new Date(HOY_ODEPA) - new Date(d)) / 864e5 < 7;
+  for (const d of Object.keys(region[0] === 'N' ? HIST_MERC : HIST_FOOD).filter(vale).sort()) {
+    const os = region[0] === 'N' ? Object.entries(HIST_MERC[d]).filter(([m]) => NOMBRE[m] === local).flatMap(([, q]) => Object.keys(q[producto] || {}))
+      : Object.entries((HIST_FOOD[d][region] || {})[producto] || {}).filter(([, l]) => l.includes(local)).map(([o]) => o);
+    for (const o of os) { const r = lugar(o)[0]; if (!ya.has(r)) visto.set(r, fechaCorta(d).slice(0, -5)); }
+  }
+  return [...visto].sort(([a], [b]) => (b === 'Región Metropolitana') - (a === 'Región Metropolitana'));
+}
+
 // Último día (dentro de 7) en que el producto llegó desde la RM a ese mercado
 function antesRM(region, producto, local) {
   const vale = (d) => (new Date(HOY_ODEPA) - new Date(d)) / 864e5 < 7;
@@ -343,9 +355,9 @@ function montarComida(raiz, k) {
       else {
         if (k[0] === 'N') h += aviso('azul', 'Datos del mercado mayorista de tu región', 'Tu local puede abastecerse en otro mercado.');
         h += locales.map((local) => {
-          const aqui = todo.filter(([, m]) => m.includes(local)).map(([o]) => o).sort((p, q) => esRM(q) - esRM(p)), previo = aqui.some(esRM) ? null : antesRM(k, actual, local);
+          const aqui = todo.filter(([, m]) => m.includes(local)).map(([o]) => o).sort((p, q) => esRM(q) - esRM(p)), previos = antes(k, actual, local, aqui);
           let li = porRegion(aqui).map(([r, d]) => { const am = r === 'Región Metropolitana'; return '<li class="' + (am ? 'am' : 've') + '"><i>' + (am ? '!' : '✓') + '</i><div><b>' + esc(r) + '</b><span>' + esc(d) + '</span></div>' + pill(am ? 'ojo' : 'ok', am ? 'Consultar origen' : 'Seguro comprar') + '</li>'; }).join('');
-          if (previo) li += '<li class="am"><i>!</i><div><b>Región Metropolitana</b><span>Llegó desde la RM el ' + esc(previo) + '</span></div>' + pill('ojo', 'Consultar origen') + '</li>';
+          li += previos.map(([r, f]) => { const am = r === 'Región Metropolitana'; return '<li class="' + (am ? 'am' : 'info') + '"><i>' + (am ? '!' : '↺') + '</i><div><b>' + esc(r) + '</b><span>Llegó el ' + esc(f) + '</span></div>' + (am ? pill('ojo', 'Consultar origen') : '') + '</li>'; }).join('');
           return acordeon(local, aqui.length ? 'Origen distribuidor' : 'Sin dato en el boletín de ese día', '<ul class="or">' + li + '</ul>' + (DATOS.TEXTOS.notaMercado[local] && aqui.length ? '<p class="mini">' + esc(DATOS.TEXTOS.notaMercado[local]) + '</p>' : ''), { open: true, ico: '<span class="ic s">' + I(IC.tienda, 20) + '</span>' });
         }).join('');
       }
