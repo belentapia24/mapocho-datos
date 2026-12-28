@@ -106,7 +106,8 @@
    "d": "No declara sobre su agua. Solo informa que es palta chilena",
    "s": "L",
    "p": "Palta",
-   "mostrar": "sí"
+   "mostrar": "sí",
+   "mix": 1
   },
   "Punto Azul": {
    "t": "ve",
@@ -129,21 +130,24 @@
    "d": "Región Metropolitana",
    "s": "F",
    "p": "Perejil|Cilantro",
-   "mostrar": "sí"
+   "mostrar": "sí",
+   "mix": 1
   },
   "Cebolla morada de Lampa": {
    "t": "am",
    "d": "Región Metropolitana",
    "s": "F",
    "p": "Cebolla",
-   "mostrar": "sí"
+   "mostrar": "sí",
+   "mix": 1
   },
   "De Calera de Tango": {
    "t": "am",
    "d": "Región Metropolitana",
    "s": "F",
    "p": "Rúcula",
-   "mostrar": "sí"
+   "mostrar": "sí",
+   "mix": 1
   },
   "Cebolla de la Sexta Región": {
    "t": "ve",
@@ -158,7 +162,8 @@
    "d": "No declara sobre su agua. Región Metropolitana y Villarrica",
    "s": "JL",
    "p": "Acelga|Apio|Cebollín|Espinaca|Limón|Rúcula|Tomate cherry|Zanahoria",
-   "mostrar": "sí"
+   "mostrar": "sí",
+   "mix": 1
   },
   "Agrolam": {
    "t": "ve",
@@ -196,14 +201,16 @@
    "x": {
     "Lechuga": "J"
    },
-   "fuente": "Lechuga vista en Jumbo por Belén, 27 dic 2026"
+   "fuente": "Lechuga vista en Jumbo por Belén, 27 dic 2026",
+   "mix": 1
   },
   "Huertorganic": {
    "t": "am",
    "d": "No declara sobre su agua. Región Metropolitana: Talagante",
    "s": "L",
    "p": "",
-   "mostrar": "sí"
+   "mostrar": "sí",
+   "mix": 1
   },
   "Minuto Verde": {
    "t": "sd",
@@ -326,7 +333,8 @@
    "d": "No declara sobre su agua. Sin dato de origen",
    "s": "JL",
    "p": "Ensaladas y mix|Zanahoria",
-   "mostrar": "sí"
+   "mostrar": "sí",
+   "mix": 1
   },
   "Natures Farm": {
    "t": "ve",
@@ -351,7 +359,8 @@
    "s": "U",
    "p": "Lechuga",
    "mostrar": "sí",
-   "fuente": "TikTok (falta link y fecha)"
+   "fuente": "TikTok (falta link y fecha)",
+   "mix": 1
   },
   "Agrícola Las Dos Marías": {
    "t": "ve",
@@ -378,7 +387,8 @@
    "s": "J",
    "p": "Limón",
    "mostrar": "sí",
-   "fuente": "pangalillo.cl; revisado el 27 dic 2026; vista en Jumbo por Belén"
+   "fuente": "pangalillo.cl; revisado el 27 dic 2026; vista en Jumbo por Belén",
+   "mix": 1
   },
   "Champiñones Abrantes": {
    "t": "am",
@@ -386,7 +396,8 @@
    "s": "J",
    "p": "Champiñón",
    "mostrar": "sí",
-   "fuente": "Reporte Minero, ene 2025; revisado el 27 dic 2026; vista en Jumbo por Belén"
+   "fuente": "Reporte Minero, ene 2025; revisado el 27 dic 2026; vista en Jumbo por Belén",
+   "mix": 1
   },
   "Setas del Huerto": {
    "t": "am",
@@ -394,7 +405,8 @@
    "s": "J",
    "p": "Champiñón",
    "mostrar": "sí",
-   "fuente": "setasdelhuerto.cl; revisado el 27 dic 2026; vista en Jumbo por Belén"
+   "fuente": "setasdelhuerto.cl; revisado el 27 dic 2026; vista en Jumbo por Belén",
+   "mix": 1
   },
   "Huertos Carolina": {
    "t": "am",
@@ -402,7 +414,8 @@
    "s": "J",
    "p": "Zanahoria",
    "mostrar": "sí",
-   "fuente": "Redagrícola (reportaje antiguo) y huertoscarolina.cl; revisado el 27 dic 2026; vista en Jumbo por Belén"
+   "fuente": "Redagrícola (reportaje antiguo) y huertoscarolina.cl; revisado el 27 dic 2026; vista en Jumbo por Belén",
+   "mix": 1
   },
   "Huer-top": {
    "t": "sd",
@@ -410,7 +423,8 @@
    "s": "J",
    "p": "Acelga",
    "mostrar": "sí",
-   "fuente": "Sin fuente sobre su cultivo; revisado el 27 dic 2026; vista en Jumbo por Belén"
+   "fuente": "Sin fuente sobre su cultivo; revisado el 27 dic 2026; vista en Jumbo por Belén",
+   "mix": 1
   }
  },
  "SUPERS": [
