@@ -342,6 +342,15 @@
    "p": "Lechuga",
    "mostrar": "sí",
    "fuente": "TikTok (falta link y fecha)"
+  },
+  "Agrícola Las Dos Marías": {
+   "t": "ve",
+   "ok": 1,
+   "d": "No declara sobre su agua. Opera en Pan de Azúcar (Coquimbo)",
+   "s": "J",
+   "p": "Lechuga",
+   "u": "https://dosmarias.cl/",
+   "mostrar": "sí"
   }
  },
  "SUPERS": [
