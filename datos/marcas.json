@@ -192,7 +192,11 @@
    "d": "Sin información sobre su agua. Región Metropolitana: Calera de Tango",
    "s": "JL",
    "p": "Endibia|Brotes de alfalfa",
-   "mostrar": "sí"
+   "mostrar": "sí",
+   "x": {
+    "Lechuga": "J"
+   },
+   "fuente": "Lechuga vista en Jumbo por Belén, 27 dic 2026"
   },
   "Huertorganic": {
    "t": "am",
