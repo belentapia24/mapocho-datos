@@ -12,9 +12,11 @@
     "Berro": "J",
     "Lechuga": "SL",
     "Papa": "L",
-    "Choclo": "L"
+    "Choclo": "L",
+    "Perejil": "J"
    },
-   "mostrar": "sí"
+   "mostrar": "sí",
+   "fuente": "Perejil visto en Jumbo por Belén, 27 dic 2026"
   },
   "Pura Hoja": {
    "t": "ve",
@@ -31,7 +33,11 @@
    "d": "Declara no usar agua del Mapocho",
    "s": "JL",
    "p": "Albahaca|Apio|Brotes y diente de dragón|Cebollín|Ensaladas y mix|Espinaca|Rabanito|Repollo|Rúcula|Zanahoria",
-   "mostrar": "sí"
+   "mostrar": "sí",
+   "x": {
+    "Perejil": "J"
+   },
+   "fuente": "Perejil visto en Jumbo por Belén, 27 dic 2026"
   },
   "Huertos del Ranco": {
    "t": "ve",
