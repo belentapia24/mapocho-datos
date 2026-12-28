@@ -1,0 +1,2257 @@
+{
+ "fecha": "2026-12-28",
+ "fuente": "ODEPA, boletín diario de precios y volúmenes",
+ "por_region": {
+  "M": {
+   "Arándano": {
+    "Provincia de Curicó": [
+     "Lo Valledor"
+    ],
+    "Región del Maule": [
+     "Lo Valledor"
+    ]
+   },
+   "Breva": {
+    "Región Metropolitana": [
+     "Lo Valledor"
+    ]
+   },
+   "Cereza": {
+    "Provincia de Curicó": [
+     "Lo Valledor"
+    ],
+    "Región Metropolitana": [
+     "Vega Central"
+    ]
+   },
+   "Durazno": {
+    "Región de O'Higgins": [
+     "Lo Valledor",
+     "Vega Central"
+    ]
+   },
+   "Frambuesa": {
+    "Provincia de Curicó": [
+     "Lo Valledor"
+    ]
+   },
+   "Frutilla": {
+    "Provincia de Melipilla": [
+     "Lo Valledor"
+    ]
+   },
+   "Limón": {
+    "Cabildo": [
+     "Lo Valledor"
+    ],
+    "Provincia de Melipilla": [
+     "Lo Valledor"
+    ],
+    "Perú": [
+     "Lo Valledor",
+     "Vega Central"
+    ],
+    "Región Metropolitana": [
+     "Vega Central"
+    ],
+    "Brasil": [
+     "Vega Central"
+    ]
+   },
+   "Mango": {
+    "Brasil": [
+     "Lo Valledor",
+     "Vega Central"
+    ],
+    "Perú": [
+     "Lo Valledor",
+     "Vega Central"
+    ]
+   },
+   "Manzana": {
+    "Provincia de Linares": [
+     "Lo Valledor"
+    ],
+    "Argentina": [
+     "Lo Valledor"
+    ]
+   },
+   "Mora": {
+    "Provincia de Curicó": [
+     "Lo Valledor"
+    ]
+   },
+   "Naranja": {
+    "Región de O'Higgins": [
+     "Lo Valledor"
+    ],
+    "Provincia de Melipilla": [
+     "Vega Central"
+    ]
+   },
+   "Nectarín": {
+    "Región de O'Higgins": [
+     "Lo Valledor",
+     "Vega Central"
+    ]
+   },
+   "Palta": {
+    "Provincia de Quillota": [
+     "Lo Valledor",
+     "Vega Central"
+    ],
+    "Región Metropolitana": [
+     "Lo Valledor",
+     "Vega Central"
+    ],
+    "Región de O'Higgins": [
+     "Lo Valledor"
+    ]
+   },
+   "Piña": {
+    "Ecuador": [
+     "Lo Valledor",
+     "Vega Central"
+    ]
+   },
+   "Plátano": {
+    "Ecuador": [
+     "Lo Valledor",
+     "Vega Central"
+    ]
+   },
+   "Uva": {
+    "Región de O'Higgins": [
+     "Lo Valledor"
+    ],
+    "Provincia de Limarí": [
+     "Lo Valledor"
+    ],
+    "Provincia de Los Andes": [
+     "Lo Valledor"
+    ]
+   },
+   "Acelga": {
+    "Región Metropolitana": [
+     "Lo Valledor"
+    ]
+   },
+   "Ajo": {
+    "Región de O'Higgins": [
+     "Lo Valledor"
+    ],
+    "China": [
+     "Lo Valledor",
+     "Vega Central"
+    ]
+   },
+   "Ají": {
+    "Provincia de Limarí": [
+     "Lo Valledor",
+     "Vega Central"
+    ],
+    "La Ligua": [
+     "Lo Valledor"
+    ],
+    "Región de Arica y Parinacota": [
+     "Lo Valledor",
+     "Vega Central"
+    ]
+   },
+   "Albahaca": {
+    "Región Metropolitana": [
+     "Lo Valledor"
+    ],
+    "Región de Arica y Parinacota": [
+     "Vega Central"
+    ]
+   },
+   "Apio": {
+    "Región de Coquimbo": [
+     "Lo Valledor"
+    ]
+   },
+   "Arveja Verde": {
+    "Carahue": [
+     "Lo Valledor"
+    ]
+   },
+   "Berenjena": {
+    "Región de Arica y Parinacota": [
+     "Lo Valledor"
+    ]
+   },
+   "Betarraga": {
+    "Región Metropolitana": [
+     "Lo Valledor"
+    ]
+   },
+   "Brócoli": {
+    "Región Metropolitana": [
+     "Lo Valledor"
+    ],
+    "Región de O'Higgins": [
+     "Lo Valledor"
+    ]
+   },
+   "Cebolla": {
+    "Región Metropolitana": [
+     "Lo Valledor"
+    ],
+    "Región de O'Higgins": [
+     "Lo Valledor"
+    ],
+    "Perú": [
+     "Vega Central"
+    ]
+   },
+   "Cebollín": {
+    "Región Metropolitana": [
+     "Lo Valledor"
+    ]
+   },
+   "Choclo": {
+    "Región Metropolitana": [
+     "Lo Valledor"
+    ],
+    "Región de O'Higgins": [
+     "Lo Valledor"
+    ],
+    "Provincia de Chacabuco": [
+     "Vega Central"
+    ]
+   },
+   "Ciboulette": {
+    "Región Metropolitana": [
+     "Lo Valledor"
+    ]
+   },
+   "Cilantro": {
+    "Región Metropolitana": [
+     "Lo Valledor"
+    ]
+   },
+   "Coliflor": {
+    "Región Metropolitana": [
+     "Lo Valledor"
+    ]
+   },
+   "Espinaca": {
+    "Región Metropolitana": [
+     "Lo Valledor"
+    ]
+   },
+   "Haba": {
+    "Carahue": [
+     "Lo Valledor"
+    ]
+   },
+   "Lechuga": {
+    "Región Metropolitana": [
+     "Lo Valledor"
+    ],
+    "Región de Coquimbo": [
+     "Lo Valledor"
+    ]
+   },
+   "Melón": {
+    "Región de O'Higgins": [
+     "Lo Valledor"
+    ]
+   },
+   "Papa": {
+    "Provincia de Melipilla": [
+     "Lo Valledor"
+    ],
+    "Región Metropolitana": [
+     "Lo Valledor",
+     "Vega Central"
+    ],
+    "Región de O'Higgins": [
+     "Vega Central"
+    ]
+   },
+   "Pepino": {
+    "Región de Arica y Parinacota": [
+     "Lo Valledor"
+    ]
+   },
+   "Perejil": {
+    "Región Metropolitana": [
+     "Lo Valledor"
+    ]
+   },
+   "Pimiento": {
+    "Región Metropolitana": [
+     "Lo Valledor"
+    ],
+    "Región de Arica y Parinacota": [
+     "Lo Valledor"
+    ]
+   },
+   "Poroto granado": {
+    "Región Metropolitana": [
+     "Lo Valledor",
+     "Vega Central"
+    ]
+   },
+   "Poroto verde": {
+    "Región Metropolitana": [
+     "Lo Valledor",
+     "Vega Central"
+    ]
+   },
+   "Repollo": {
+    "Región Metropolitana": [
+     "Lo Valledor"
+    ]
+   },
+   "Sandía": {
+    "Paine": [
+     "Lo Valledor"
+    ],
+    "Región de O'Higgins": [
+     "Lo Valledor"
+    ]
+   },
+   "Tomate": {
+    "Región de Arica y Parinacota": [
+     "Lo Valledor"
+    ],
+    "Provincia de Quillota": [
+     "Lo Valledor"
+    ],
+    "Región de O'Higgins": [
+     "Lo Valledor"
+    ]
+   },
+   "Zanahoria": {
+    "Región Metropolitana": [
+     "Lo Valledor"
+    ]
+   },
+   "Zapallo": {
+    "Región Metropolitana": [
+     "Lo Valledor"
+    ],
+    "Región de O'Higgins": [
+     "Lo Valledor"
+    ]
+   },
+   "Zapallo italiano": {
+    "Región Metropolitana": [
+     "Lo Valledor"
+    ]
+   },
+   "Coco": {
+    "Perú": [
+     "Vega Central"
+    ]
+   },
+   "Damasco": {
+    "Región Metropolitana": [
+     "Vega Central"
+    ]
+   },
+   "Mandarina": {
+    "Provincia de San Felipe de Aconcagua": [
+     "Vega Central"
+    ]
+   },
+   "Maracuyá": {
+    "Región de Arica y Parinacota": [
+     "Vega Central"
+    ]
+   },
+   "Camote": {
+    "Perú": [
+     "Vega Central"
+    ]
+   },
+   "Jengibre": {
+    "Perú": [
+     "Vega Central"
+    ]
+   }
+  },
+  "V": {
+   "Arándano": {
+    "Provincia de Linares": [
+     "La Calera"
+    ]
+   },
+   "Cereza": {
+    "Provincia de Curicó": [
+     "La Calera"
+    ]
+   },
+   "Damasco": {
+    "Provincia de San Felipe de Aconcagua": [
+     "La Calera"
+    ]
+   },
+   "Durazno": {
+    "Provincia de San Felipe de Aconcagua": [
+     "La Calera"
+    ],
+    "Región de O'Higgins": [
+     "La Calera"
+    ]
+   },
+   "Frutilla": {
+    "Provincia de Melipilla": [
+     "La Calera"
+    ]
+   },
+   "Limón": {
+    "Provincia de Quillota": [
+     "La Calera"
+    ]
+   },
+   "Mango": {
+    "Perú": [
+     "La Calera"
+    ]
+   },
+   "Manzana": {
+    "Provincia de Curicó": [
+     "La Calera"
+    ]
+   },
+   "Naranja": {
+    "Provincia de Quillota": [
+     "La Calera"
+    ]
+   },
+   "Nectarín": {
+    "Provincia de San Felipe de Aconcagua": [
+     "La Calera"
+    ]
+   },
+   "Palta": {
+    "Provincia de Quillota": [
+     "La Calera"
+    ]
+   },
+   "Piña": {
+    "Ecuador": [
+     "La Calera"
+    ]
+   },
+   "Plátano": {
+    "Ecuador": [
+     "La Calera"
+    ]
+   },
+   "Uva": {
+    "Provincia de Copiapó": [
+     "La Calera"
+    ]
+   },
+   "Acelga": {
+    "Provincia de Quillota": [
+     "La Calera"
+    ]
+   },
+   "Ajo": {
+    "China": [
+     "La Calera"
+    ]
+   },
+   "Ají": {
+    "Provincia de Quillota": [
+     "La Calera"
+    ]
+   },
+   "Apio": {
+    "Provincia de Limarí": [
+     "La Calera"
+    ]
+   },
+   "Betarraga": {
+    "Limache": [
+     "La Calera"
+    ],
+    "Provincia de Quillota": [
+     "La Calera"
+    ]
+   },
+   "Brócoli": {
+    "Provincia de Quillota": [
+     "La Calera"
+    ],
+    "Provincia de Santiago": [
+     "La Calera"
+    ]
+   },
+   "Cebolla": {
+    "Provincia de Quillota": [
+     "La Calera"
+    ]
+   },
+   "Cebollín": {
+    "Provincia de Quillota": [
+     "La Calera"
+    ]
+   },
+   "Choclo": {
+    "Región Metropolitana": [
+     "La Calera"
+    ],
+    "Región de O'Higgins": [
+     "La Calera"
+    ]
+   },
+   "Cilantro": {
+    "Provincia de Quillota": [
+     "La Calera"
+    ]
+   },
+   "Coliflor": {
+    "Provincia de Quillota": [
+     "La Calera"
+    ],
+    "Provincia de Santiago": [
+     "La Calera"
+    ]
+   },
+   "Espinaca": {
+    "Provincia de Quillota": [
+     "La Calera"
+    ]
+   },
+   "Espárragos": {
+    "Región de Valparaíso": [
+     "La Calera"
+    ]
+   },
+   "Lechuga": {
+    "Provincia de Quillota": [
+     "La Calera"
+    ],
+    "Hijuelas": [
+     "La Calera"
+    ]
+   },
+   "Melón": {
+    "Región de O'Higgins": [
+     "La Calera"
+    ],
+    "Región Metropolitana": [
+     "La Calera"
+    ]
+   },
+   "Papa": {
+    "Región de O'Higgins": [
+     "La Calera"
+    ],
+    "Región de La Araucanía": [
+     "La Calera"
+    ],
+    "Provincia de Quillota": [
+     "La Calera"
+    ]
+   },
+   "Pepino": {
+    "Provincia de Quillota": [
+     "La Calera"
+    ]
+   },
+   "Pimiento": {
+    "Limache": [
+     "La Calera"
+    ],
+    "Provincia de Quillota": [
+     "La Calera"
+    ]
+   },
+   "Poroto granado": {
+    "Provincia de Quillota": [
+     "La Calera"
+    ]
+   },
+   "Poroto verde": {
+    "Provincia de Quillota": [
+     "La Calera"
+    ]
+   },
+   "Repollo": {
+    "Provincia de Quillota": [
+     "La Calera"
+    ],
+    "Provincia de Santiago": [
+     "La Calera"
+    ]
+   },
+   "Sandía": {
+    "Región de O'Higgins": [
+     "La Calera"
+    ]
+   },
+   "Tomate": {
+    "Limache": [
+     "La Calera"
+    ],
+    "Provincia de Quillota": [
+     "La Calera"
+    ],
+    "Región de Arica y Parinacota": [
+     "La Calera"
+    ]
+   },
+   "Zanahoria": {
+    "Provincia de Quillota": [
+     "La Calera"
+    ]
+   },
+   "Zapallo": {
+    "Provincia de Talca": [
+     "La Calera"
+    ]
+   },
+   "Zapallo italiano": {
+    "Provincia de Quillota": [
+     "La Calera"
+    ]
+   }
+  }
+ },
+ "por_mercado": {
+  "Lo Valledor (Santiago)": {
+   "Arándano (blue)": {
+    "Provincia de Curicó": [
+     "Lo Valledor"
+    ],
+    "Región del Maule": [
+     "Lo Valledor"
+    ]
+   },
+   "Breva": {
+    "Región Metropolitana": [
+     "Lo Valledor"
+    ]
+   },
+   "Cereza": {
+    "Provincia de Curicó": [
+     "Lo Valledor"
+    ]
+   },
+   "Durazno": {
+    "Región de O'Higgins": [
+     "Lo Valledor"
+    ]
+   },
+   "Frambuesa": {
+    "Provincia de Curicó": [
+     "Lo Valledor"
+    ]
+   },
+   "Frutilla": {
+    "Provincia de Melipilla": [
+     "Lo Valledor"
+    ]
+   },
+   "Limón": {
+    "Cabildo": [
+     "Lo Valledor"
+    ],
+    "Provincia de Melipilla": [
+     "Lo Valledor"
+    ],
+    "Perú": [
+     "Lo Valledor"
+    ]
+   },
+   "Mango": {
+    "Brasil": [
+     "Lo Valledor"
+    ],
+    "Perú": [
+     "Lo Valledor"
+    ]
+   },
+   "Manzana": {
+    "Provincia de Linares": [
+     "Lo Valledor"
+    ],
+    "Argentina": [
+     "Lo Valledor"
+    ]
+   },
+   "Mora": {
+    "Provincia de Curicó": [
+     "Lo Valledor"
+    ]
+   },
+   "Naranja": {
+    "Región de O'Higgins": [
+     "Lo Valledor"
+    ]
+   },
+   "Nectarín": {
+    "Región de O'Higgins": [
+     "Lo Valledor"
+    ]
+   },
+   "Palta": {
+    "Provincia de Quillota": [
+     "Lo Valledor"
+    ],
+    "Región Metropolitana": [
+     "Lo Valledor"
+    ],
+    "Región de O'Higgins": [
+     "Lo Valledor"
+    ]
+   },
+   "Piña": {
+    "Ecuador": [
+     "Lo Valledor"
+    ]
+   },
+   "Plátano": {
+    "Ecuador": [
+     "Lo Valledor"
+    ]
+   },
+   "Uva": {
+    "Región de O'Higgins": [
+     "Lo Valledor"
+    ],
+    "Provincia de Limarí": [
+     "Lo Valledor"
+    ],
+    "Provincia de Los Andes": [
+     "Lo Valledor"
+    ]
+   },
+   "Acelga": {
+    "Región Metropolitana": [
+     "Lo Valledor"
+    ]
+   },
+   "Ajo": {
+    "Región de O'Higgins": [
+     "Lo Valledor"
+    ],
+    "China": [
+     "Lo Valledor"
+    ]
+   },
+   "Ají": {
+    "Provincia de Limarí": [
+     "Lo Valledor"
+    ],
+    "La Ligua": [
+     "Lo Valledor"
+    ],
+    "Región de Arica y Parinacota": [
+     "Lo Valledor"
+    ]
+   },
+   "Albahaca": {
+    "Región Metropolitana": [
+     "Lo Valledor"
+    ]
+   },
+   "Apio": {
+    "Región de Coquimbo": [
+     "Lo Valledor"
+    ]
+   },
+   "Arveja Verde": {
+    "Carahue": [
+     "Lo Valledor"
+    ]
+   },
+   "Berenjena": {
+    "Región de Arica y Parinacota": [
+     "Lo Valledor"
+    ]
+   },
+   "Betarraga": {
+    "Región Metropolitana": [
+     "Lo Valledor"
+    ]
+   },
+   "Brócoli": {
+    "Región Metropolitana": [
+     "Lo Valledor"
+    ],
+    "Región de O'Higgins": [
+     "Lo Valledor"
+    ]
+   },
+   "Cebolla": {
+    "Región Metropolitana": [
+     "Lo Valledor"
+    ],
+    "Región de O'Higgins": [
+     "Lo Valledor"
+    ]
+   },
+   "Cebollín": {
+    "Región Metropolitana": [
+     "Lo Valledor"
+    ]
+   },
+   "Choclo": {
+    "Región Metropolitana": [
+     "Lo Valledor"
+    ],
+    "Región de O'Higgins": [
+     "Lo Valledor"
+    ]
+   },
+   "Ciboulette": {
+    "Región Metropolitana": [
+     "Lo Valledor"
+    ]
+   },
+   "Cilantro": {
+    "Región Metropolitana": [
+     "Lo Valledor"
+    ]
+   },
+   "Coliflor": {
+    "Región Metropolitana": [
+     "Lo Valledor"
+    ]
+   },
+   "Espinaca": {
+    "Región Metropolitana": [
+     "Lo Valledor"
+    ]
+   },
+   "Haba": {
+    "Carahue": [
+     "Lo Valledor"
+    ]
+   },
+   "Lechuga": {
+    "Región Metropolitana": [
+     "Lo Valledor"
+    ],
+    "Región de Coquimbo": [
+     "Lo Valledor"
+    ]
+   },
+   "Melón": {
+    "Región de O'Higgins": [
+     "Lo Valledor"
+    ]
+   },
+   "Papa": {
+    "Provincia de Melipilla": [
+     "Lo Valledor"
+    ],
+    "Región Metropolitana": [
+     "Lo Valledor"
+    ]
+   },
+   "Pepino ensalada": {
+    "Región de Arica y Parinacota": [
+     "Lo Valledor"
+    ]
+   },
+   "Perejil": {
+    "Región Metropolitana": [
+     "Lo Valledor"
+    ]
+   },
+   "Pimiento": {
+    "Región Metropolitana": [
+     "Lo Valledor"
+    ],
+    "Región de Arica y Parinacota": [
+     "Lo Valledor"
+    ]
+   },
+   "Poroto granado": {
+    "Región Metropolitana": [
+     "Lo Valledor"
+    ]
+   },
+   "Poroto verde": {
+    "Región Metropolitana": [
+     "Lo Valledor"
+    ]
+   },
+   "Repollo": {
+    "Región Metropolitana": [
+     "Lo Valledor"
+    ]
+   },
+   "Sandia": {
+    "Paine": [
+     "Lo Valledor"
+    ],
+    "Región de O'Higgins": [
+     "Lo Valledor"
+    ]
+   },
+   "Tomate": {
+    "Región de Arica y Parinacota": [
+     "Lo Valledor"
+    ],
+    "Provincia de Quillota": [
+     "Lo Valledor"
+    ],
+    "Región de O'Higgins": [
+     "Lo Valledor"
+    ]
+   },
+   "Zanahoria": {
+    "Región Metropolitana": [
+     "Lo Valledor"
+    ]
+   },
+   "Zapallo": {
+    "Región Metropolitana": [
+     "Lo Valledor"
+    ],
+    "Región de O'Higgins": [
+     "Lo Valledor"
+    ]
+   },
+   "Zapallo italiano": {
+    "Región Metropolitana": [
+     "Lo Valledor"
+    ]
+   }
+  },
+  "Vega Central (Santiago)": {
+   "Cereza": {
+    "Región Metropolitana": [
+     "Vega Central"
+    ]
+   },
+   "Coco": {
+    "Perú": [
+     "Vega Central"
+    ]
+   },
+   "Damasco": {
+    "Región Metropolitana": [
+     "Vega Central"
+    ]
+   },
+   "Durazno": {
+    "Región de O'Higgins": [
+     "Vega Central"
+    ]
+   },
+   "Limón": {
+    "Región Metropolitana": [
+     "Vega Central"
+    ],
+    "Brasil": [
+     "Vega Central"
+    ],
+    "Perú": [
+     "Vega Central"
+    ]
+   },
+   "Mandarina": {
+    "Provincia de San Felipe de Aconcagua": [
+     "Vega Central"
+    ]
+   },
+   "Mango": {
+    "Brasil": [
+     "Vega Central"
+    ],
+    "Perú": [
+     "Vega Central"
+    ]
+   },
+   "Maracuyá": {
+    "Región de Arica y Parinacota": [
+     "Vega Central"
+    ]
+   },
+   "Naranja": {
+    "Provincia de Melipilla": [
+     "Vega Central"
+    ]
+   },
+   "Nectarín": {
+    "Región de O'Higgins": [
+     "Vega Central"
+    ]
+   },
+   "Palta": {
+    "Región Metropolitana": [
+     "Vega Central"
+    ],
+    "Provincia de Quillota": [
+     "Vega Central"
+    ]
+   },
+   "Piña": {
+    "Ecuador": [
+     "Vega Central"
+    ]
+   },
+   "Plátano": {
+    "Ecuador": [
+     "Vega Central"
+    ]
+   },
+   "Ajo": {
+    "China": [
+     "Vega Central"
+    ]
+   },
+   "Ají": {
+    "Región de Arica y Parinacota": [
+     "Vega Central"
+    ],
+    "Provincia de Limarí": [
+     "Vega Central"
+    ]
+   },
+   "Albahaca": {
+    "Región de Arica y Parinacota": [
+     "Vega Central"
+    ]
+   },
+   "Camote": {
+    "Perú": [
+     "Vega Central"
+    ]
+   },
+   "Cebolla": {
+    "Perú": [
+     "Vega Central"
+    ]
+   },
+   "Choclo": {
+    "Provincia de Chacabuco": [
+     "Vega Central"
+    ]
+   },
+   "Jengibre": {
+    "Perú": [
+     "Vega Central"
+    ]
+   },
+   "Papa": {
+    "Región Metropolitana": [
+     "Vega Central"
+    ],
+    "Región de O'Higgins": [
+     "Vega Central"
+    ]
+   },
+   "Poroto granado": {
+    "Región Metropolitana": [
+     "Vega Central"
+    ]
+   },
+   "Poroto verde": {
+    "Región Metropolitana": [
+     "Vega Central"
+    ]
+   }
+  },
+  "Talca": {
+   "Arándano (blue)": {
+    "Provincia de Curicó": [
+     "Talca"
+    ]
+   },
+   "Cereza": {
+    "Provincia de Curicó": [
+     "Talca"
+    ]
+   },
+   "Ciruela": {
+    "Provincia de Curicó": [
+     "Talca"
+    ]
+   },
+   "Durazno": {
+    "Región de O'Higgins": [
+     "Talca"
+    ]
+   },
+   "Frutilla": {
+    "Provincia de Melipilla": [
+     "Talca"
+    ],
+    "Región del Maule": [
+     "Talca"
+    ]
+   },
+   "Limón": {
+    "Región de O'Higgins": [
+     "Talca"
+    ],
+    "Provincia de Limarí": [
+     "Talca"
+    ]
+   },
+   "Naranja": {
+    "Región de O'Higgins": [
+     "Talca"
+    ]
+   },
+   "Nectarín": {
+    "Región de O'Higgins": [
+     "Talca"
+    ]
+   },
+   "Palta": {
+    "Región de O'Higgins": [
+     "Talca"
+    ]
+   },
+   "Plátano": {
+    "Ecuador": [
+     "Talca"
+    ]
+   },
+   "Acelga": {
+    "Región del Maule": [
+     "Talca"
+    ]
+   },
+   "Ajo": {
+    "China": [
+     "Talca"
+    ]
+   },
+   "Ají": {
+    "Región del Maule": [
+     "Talca"
+    ]
+   },
+   "Arveja Verde": {
+    "Región de La Araucanía": [
+     "Talca"
+    ]
+   },
+   "Berenjena": {
+    "Región del Maule": [
+     "Talca"
+    ]
+   },
+   "Betarraga": {
+    "Región del Maule": [
+     "Talca"
+    ]
+   },
+   "Cebolla": {
+    "Región del Maule": [
+     "Talca"
+    ]
+   },
+   "Choclo": {
+    "Región del Maule": [
+     "Talca"
+    ]
+   },
+   "Lechuga": {
+    "Región del Maule": [
+     "Talca"
+    ]
+   },
+   "Papa": {
+    "Región del Maule": [
+     "Talca"
+    ]
+   },
+   "Pepino ensalada": {
+    "Región del Maule": [
+     "Talca"
+    ]
+   },
+   "Pimiento": {
+    "Región del Maule": [
+     "Talca"
+    ]
+   },
+   "Poroto granado": {
+    "Región del Maule": [
+     "Talca"
+    ]
+   },
+   "Poroto verde": {
+    "Región del Maule": [
+     "Talca"
+    ]
+   },
+   "Repollo": {
+    "Región del Maule": [
+     "Talca"
+    ]
+   },
+   "Sandia": {
+    "Región del Maule": [
+     "Talca"
+    ]
+   },
+   "Tomate": {
+    "Región del Maule": [
+     "Talca"
+    ]
+   },
+   "Zapallo": {
+    "Región del Maule": [
+     "Talca"
+    ]
+   },
+   "Zapallo italiano": {
+    "Región del Maule": [
+     "Talca"
+    ]
+   }
+  },
+  "La Calera": {
+   "Arándano (blue)": {
+    "Provincia de Linares": [
+     "La Calera"
+    ]
+   },
+   "Cereza": {
+    "Provincia de Curicó": [
+     "La Calera"
+    ]
+   },
+   "Damasco": {
+    "Provincia de San Felipe de Aconcagua": [
+     "La Calera"
+    ]
+   },
+   "Durazno": {
+    "Provincia de San Felipe de Aconcagua": [
+     "La Calera"
+    ],
+    "Región de O'Higgins": [
+     "La Calera"
+    ]
+   },
+   "Frutilla": {
+    "Provincia de Melipilla": [
+     "La Calera"
+    ]
+   },
+   "Limón": {
+    "Provincia de Quillota": [
+     "La Calera"
+    ]
+   },
+   "Mango": {
+    "Perú": [
+     "La Calera"
+    ]
+   },
+   "Manzana": {
+    "Provincia de Curicó": [
+     "La Calera"
+    ]
+   },
+   "Naranja": {
+    "Provincia de Quillota": [
+     "La Calera"
+    ]
+   },
+   "Nectarín": {
+    "Provincia de San Felipe de Aconcagua": [
+     "La Calera"
+    ]
+   },
+   "Palta": {
+    "Provincia de Quillota": [
+     "La Calera"
+    ]
+   },
+   "Piña": {
+    "Ecuador": [
+     "La Calera"
+    ]
+   },
+   "Plátano": {
+    "Ecuador": [
+     "La Calera"
+    ]
+   },
+   "Uva": {
+    "Provincia de Copiapó": [
+     "La Calera"
+    ]
+   },
+   "Acelga": {
+    "Provincia de Quillota": [
+     "La Calera"
+    ]
+   },
+   "Ajo": {
+    "China": [
+     "La Calera"
+    ]
+   },
+   "Ají": {
+    "Provincia de Quillota": [
+     "La Calera"
+    ]
+   },
+   "Apio": {
+    "Provincia de Limarí": [
+     "La Calera"
+    ]
+   },
+   "Betarraga": {
+    "Limache": [
+     "La Calera"
+    ],
+    "Provincia de Quillota": [
+     "La Calera"
+    ]
+   },
+   "Brócoli": {
+    "Provincia de Quillota": [
+     "La Calera"
+    ],
+    "Provincia de Santiago": [
+     "La Calera"
+    ]
+   },
+   "Cebolla": {
+    "Provincia de Quillota": [
+     "La Calera"
+    ]
+   },
+   "Cebollín": {
+    "Provincia de Quillota": [
+     "La Calera"
+    ]
+   },
+   "Choclo": {
+    "Región Metropolitana": [
+     "La Calera"
+    ],
+    "Región de O'Higgins": [
+     "La Calera"
+    ]
+   },
+   "Cilantro": {
+    "Provincia de Quillota": [
+     "La Calera"
+    ]
+   },
+   "Coliflor": {
+    "Provincia de Quillota": [
+     "La Calera"
+    ],
+    "Provincia de Santiago": [
+     "La Calera"
+    ]
+   },
+   "Espinaca": {
+    "Provincia de Quillota": [
+     "La Calera"
+    ]
+   },
+   "Espárragos": {
+    "Región de Valparaíso": [
+     "La Calera"
+    ]
+   },
+   "Lechuga": {
+    "Provincia de Quillota": [
+     "La Calera"
+    ],
+    "Hijuelas": [
+     "La Calera"
+    ]
+   },
+   "Melón": {
+    "Región de O'Higgins": [
+     "La Calera"
+    ],
+    "Región Metropolitana": [
+     "La Calera"
+    ]
+   },
+   "Papa": {
+    "Región de O'Higgins": [
+     "La Calera"
+    ],
+    "Región de La Araucanía": [
+     "La Calera"
+    ],
+    "Provincia de Quillota": [
+     "La Calera"
+    ]
+   },
+   "Pepino ensalada": {
+    "Provincia de Quillota": [
+     "La Calera"
+    ]
+   },
+   "Pimiento": {
+    "Limache": [
+     "La Calera"
+    ],
+    "Provincia de Quillota": [
+     "La Calera"
+    ]
+   },
+   "Poroto granado": {
+    "Provincia de Quillota": [
+     "La Calera"
+    ]
+   },
+   "Poroto verde": {
+    "Provincia de Quillota": [
+     "La Calera"
+    ]
+   },
+   "Repollo": {
+    "Provincia de Quillota": [
+     "La Calera"
+    ],
+    "Provincia de Santiago": [
+     "La Calera"
+    ]
+   },
+   "Sandia": {
+    "Región de O'Higgins": [
+     "La Calera"
+    ]
+   },
+   "Tomate": {
+    "Limache": [
+     "La Calera"
+    ],
+    "Provincia de Quillota": [
+     "La Calera"
+    ],
+    "Región de Arica y Parinacota": [
+     "La Calera"
+    ]
+   },
+   "Zanahoria": {
+    "Provincia de Quillota": [
+     "La Calera"
+    ]
+   },
+   "Zapallo": {
+    "Provincia de Talca": [
+     "La Calera"
+    ]
+   },
+   "Zapallo italiano": {
+    "Provincia de Quillota": [
+     "La Calera"
+    ]
+   }
+  },
+  "La Serena": {
+   "Arándano (blue)": {
+    "Provincia de Curicó": [
+     "La Serena"
+    ]
+   },
+   "Cereza": {
+    "Provincia de Curicó": [
+     "La Serena"
+    ]
+   },
+   "Durazno": {
+    "Región de O'Higgins": [
+     "La Serena"
+    ]
+   },
+   "Frutilla": {
+    "Provincia de Melipilla": [
+     "La Serena"
+    ]
+   },
+   "Limón": {
+    "Provincia de Limarí": [
+     "La Serena"
+    ],
+    "Provincia del Elquí": [
+     "La Serena"
+    ]
+   },
+   "Mango": {
+    "Perú": [
+     "La Serena"
+    ]
+   },
+   "Manzana": {
+    "Provincia de Curicó": [
+     "La Serena"
+    ]
+   },
+   "Naranja": {
+    "Provincia de Limarí": [
+     "La Serena"
+    ]
+   },
+   "Nectarín": {
+    "Región de O'Higgins": [
+     "La Serena"
+    ]
+   },
+   "Palta": {
+    "Provincia de Limarí": [
+     "La Serena"
+    ]
+   },
+   "Piña": {
+    "Ecuador": [
+     "La Serena"
+    ]
+   },
+   "Plátano": {
+    "Ecuador": [
+     "La Serena"
+    ]
+   },
+   "Uva": {
+    "Provincia de Limarí": [
+     "La Serena"
+    ]
+   },
+   "Acelga": {
+    "Provincia del Elquí": [
+     "La Serena"
+    ]
+   },
+   "Ajo": {
+    "China": [
+     "La Serena"
+    ]
+   },
+   "Berenjena": {
+    "Región de Arica y Parinacota": [
+     "La Serena"
+    ]
+   },
+   "Brócoli": {
+    "Provincia del Elquí": [
+     "La Serena"
+    ]
+   },
+   "Camote": {
+    "Perú": [
+     "La Serena"
+    ]
+   },
+   "Cebolla": {
+    "Región de Arica y Parinacota": [
+     "La Serena"
+    ]
+   },
+   "Cebollín": {
+    "Provincia del Elquí": [
+     "La Serena"
+    ]
+   },
+   "Choclo": {
+    "Provincia de Limarí": [
+     "La Serena"
+    ]
+   },
+   "Cilantro": {
+    "Provincia del Elquí": [
+     "La Serena"
+    ]
+   },
+   "Coliflor": {
+    "Provincia del Elquí": [
+     "La Serena"
+    ]
+   },
+   "Espinaca": {
+    "Provincia del Elquí": [
+     "La Serena"
+    ]
+   },
+   "Lechuga": {
+    "Provincia del Elquí": [
+     "La Serena"
+    ]
+   },
+   "Papa": {
+    "Provincia del Elquí": [
+     "La Serena"
+    ]
+   },
+   "Pepino ensalada": {
+    "Región de Arica y Parinacota": [
+     "La Serena"
+    ]
+   },
+   "Pimiento": {
+    "Provincia de Limarí": [
+     "La Serena"
+    ],
+    "Región de Arica y Parinacota": [
+     "La Serena"
+    ]
+   },
+   "Repollo": {
+    "Provincia del Elquí": [
+     "La Serena"
+    ]
+   },
+   "Tomate": {
+    "Región de Arica y Parinacota": [
+     "La Serena"
+    ],
+    "Provincia de Limarí": [
+     "La Serena"
+    ]
+   },
+   "Yuca": {
+    "Perú": [
+     "La Serena"
+    ]
+   },
+   "Zanahoria": {
+    "Provincia del Elquí": [
+     "La Serena"
+    ]
+   },
+   "Zapallo": {
+    "Región de O'Higgins": [
+     "La Serena"
+    ]
+   },
+   "Zapallo italiano": {
+    "Provincia del Elquí": [
+     "La Serena"
+    ]
+   }
+  },
+  "Ovalle / Limarí": {},
+  "Concepción": {},
+  "Puerto Montt": {
+   "Arándano (blue)": {
+    "Región del Maule": [
+     "Puerto Montt"
+    ]
+   },
+   "Cereza": {
+    "Provincia de Curicó": [
+     "Puerto Montt"
+    ]
+   },
+   "Ciruela": {
+    "Región de O'Higgins": [
+     "Puerto Montt"
+    ]
+   },
+   "Damasco": {
+    "Región Metropolitana": [
+     "Puerto Montt"
+    ]
+   },
+   "Durazno": {
+    "Región de O'Higgins": [
+     "Puerto Montt"
+    ]
+   },
+   "Frutilla": {
+    "Provincia de Melipilla": [
+     "Puerto Montt"
+    ],
+    "Región de La Araucanía": [
+     "Puerto Montt"
+    ]
+   },
+   "Limón": {
+    "Provincia de Melipilla": [
+     "Puerto Montt"
+    ]
+   },
+   "Mango": {
+    "Perú": [
+     "Puerto Montt"
+    ]
+   },
+   "Manzana": {
+    "Provincia de Curicó": [
+     "Puerto Montt"
+    ]
+   },
+   "Naranja": {
+    "Región de O'Higgins": [
+     "Puerto Montt"
+    ]
+   },
+   "Nectarín": {
+    "Región de O'Higgins": [
+     "Puerto Montt"
+    ]
+   },
+   "Palta": {
+    "Provincia de Quillota": [
+     "Puerto Montt"
+    ]
+   },
+   "Pera": {
+    "Provincia de Curicó": [
+     "Puerto Montt"
+    ]
+   },
+   "Piña": {
+    "Ecuador": [
+     "Puerto Montt"
+    ]
+   },
+   "Plátano": {
+    "Ecuador": [
+     "Puerto Montt"
+    ]
+   },
+   "Pomelo": {
+    "Región de O'Higgins": [
+     "Puerto Montt"
+    ]
+   },
+   "Uva": {
+    "Provincia de Copiapó": [
+     "Puerto Montt"
+    ]
+   },
+   "Choclo": {
+    "Región de O'Higgins": [
+     "Puerto Montt"
+    ]
+   },
+   "Ciboulette": {
+    "Región Metropolitana": [
+     "Puerto Montt"
+    ]
+   },
+   "Cilantro": {
+    "Región de La Araucanía": [
+     "Puerto Montt"
+    ]
+   },
+   "Haba": {
+    "Región de La Araucanía": [
+     "Puerto Montt"
+    ]
+   },
+   "Lechuga": {
+    "Región Metropolitana": [
+     "Puerto Montt"
+    ]
+   },
+   "Papa": {
+    "Región de La Araucanía": [
+     "Puerto Montt"
+    ]
+   },
+   "Pepino ensalada": {
+    "Región del Maule": [
+     "Puerto Montt"
+    ]
+   },
+   "Repollo": {
+    "Región Metropolitana": [
+     "Puerto Montt"
+    ]
+   },
+   "Tomate": {
+    "Provincia de Quillota": [
+     "Puerto Montt"
+    ]
+   },
+   "Zanahoria": {
+    "Región Metropolitana": [
+     "Puerto Montt"
+    ]
+   },
+   "Zapallo": {
+    "Región de O'Higgins": [
+     "Puerto Montt"
+    ]
+   }
+  },
+  "Temuco": {
+   "Cereza": {
+    "Región del Maule": [
+     "Temuco"
+    ]
+   },
+   "Ciruela": {
+    "Región de O'Higgins": [
+     "Temuco"
+    ]
+   },
+   "Coco": {
+    "Perú": [
+     "Temuco"
+    ]
+   },
+   "Damasco": {
+    "Región de O'Higgins": [
+     "Temuco"
+    ]
+   },
+   "Durazno": {
+    "Región de O'Higgins": [
+     "Temuco"
+    ]
+   },
+   "Granada": {
+    "Provincia de Limarí": [
+     "Temuco"
+    ]
+   },
+   "Limón": {
+    "Región de Arica y Parinacota": [
+     "Temuco"
+    ],
+    "Región de O'Higgins": [
+     "Temuco"
+    ],
+    "Perú": [
+     "Temuco"
+    ]
+   },
+   "Mandarina": {
+    "Región de O'Higgins": [
+     "Temuco"
+    ]
+   },
+   "Mango": {
+    "Perú": [
+     "Temuco"
+    ]
+   },
+   "Manzana": {
+    "Región del Maule": [
+     "Temuco"
+    ],
+    "Provincia de Malleco": [
+     "Temuco"
+    ]
+   },
+   "Maracuyá": {
+    "Región de Arica y Parinacota": [
+     "Temuco"
+    ]
+   },
+   "Naranja": {
+    "Región de O'Higgins": [
+     "Temuco"
+    ]
+   },
+   "Nectarín": {
+    "Región de O'Higgins": [
+     "Temuco"
+    ]
+   },
+   "Palta": {
+    "Provincia de Quillota": [
+     "Temuco"
+    ]
+   },
+   "Piña": {
+    "Ecuador": [
+     "Temuco"
+    ]
+   },
+   "Plátano": {
+    "Ecuador": [
+     "Temuco"
+    ]
+   },
+   "Pomelo": {
+    "Región de O'Higgins": [
+     "Temuco"
+    ]
+   },
+   "Uva": {
+    "Provincia de Limarí": [
+     "Temuco"
+    ],
+    "Provincia de Copiapó": [
+     "Temuco"
+    ]
+   },
+   "Acelga": {
+    "Provincia de Cautín": [
+     "Temuco"
+    ]
+   },
+   "Ajo": {
+    "China": [
+     "Temuco"
+    ]
+   },
+   "Ají": {
+    "Región de Arica y Parinacota": [
+     "Temuco"
+    ],
+    "Región del Maule": [
+     "Temuco"
+    ]
+   },
+   "Albahaca": {
+    "Región Metropolitana": [
+     "Temuco"
+    ]
+   },
+   "Apio": {
+    "Provincia del Elquí": [
+     "Temuco"
+    ]
+   },
+   "Berenjena": {
+    "Región de Arica y Parinacota": [
+     "Temuco"
+    ]
+   },
+   "Brócoli": {
+    "Provincia del Elquí": [
+     "Temuco"
+    ]
+   },
+   "Camote": {
+    "Perú": [
+     "Temuco"
+    ]
+   },
+   "Cebolla": {
+    "Región de O'Higgins": [
+     "Temuco"
+    ]
+   },
+   "Cebollín": {
+    "Región de O'Higgins": [
+     "Temuco"
+    ]
+   },
+   "Choclo": {
+    "Región del Maule": [
+     "Temuco"
+    ],
+    "Provincia de Limarí": [
+     "Temuco"
+    ]
+   },
+   "Ciboulette": {
+    "Provincia de Cautín": [
+     "Temuco"
+    ]
+   },
+   "Cilantro": {
+    "Provincia de Cautín": [
+     "Temuco"
+    ]
+   },
+   "Coliflor": {
+    "Provincia del Elquí": [
+     "Temuco"
+    ]
+   },
+   "Espinaca": {
+    "Región de La Araucanía": [
+     "Temuco"
+    ]
+   },
+   "Jengibre": {
+    "Perú": [
+     "Temuco"
+    ]
+   },
+   "Lechuga": {
+    "Provincia del Elquí": [
+     "Temuco"
+    ],
+    "Región de La Araucanía": [
+     "Temuco"
+    ]
+   },
+   "Papa": {
+    "Provincia de Cautín": [
+     "Temuco"
+    ]
+   },
+   "Pepino ensalada": {
+    "Región de Arica y Parinacota": [
+     "Temuco"
+    ],
+    "Región del Maule": [
+     "Temuco"
+    ]
+   },
+   "Pimiento": {
+    "Región de Arica y Parinacota": [
+     "Temuco"
+    ]
+   },
+   "Repollo": {
+    "Provincia del Elquí": [
+     "Temuco"
+    ]
+   },
+   "Sandia": {
+    "Paine": [
+     "Temuco"
+    ],
+    "Región del Maule": [
+     "Temuco"
+    ]
+   },
+   "Tomate": {
+    "Región de Arica y Parinacota": [
+     "Temuco"
+    ],
+    "Región del Maule": [
+     "Temuco"
+    ]
+   },
+   "Zanahoria": {
+    "Región de La Araucanía": [
+     "Temuco"
+    ]
+   },
+   "Zapallo": {
+    "Región del Maule": [
+     "Temuco"
+    ]
+   },
+   "Zapallo italiano": {
+    "Región de O'Higgins": [
+     "Temuco"
+    ]
+   }
+  },
+  "Chillán": {
+   "Arándano (blue)": {
+    "Región de Ñuble": [
+     "Chillán"
+    ]
+   },
+   "Cereza": {
+    "Región de Ñuble": [
+     "Chillán"
+    ],
+    "Provincia de Curicó": [
+     "Chillán"
+    ]
+   },
+   "Ciruela": {
+    "Región de O'Higgins": [
+     "Chillán"
+    ]
+   },
+   "Damasco": {
+    "Región de O'Higgins": [
+     "Chillán"
+    ]
+   },
+   "Durazno": {
+    "Región de O'Higgins": [
+     "Chillán"
+    ]
+   },
+   "Frambuesa": {
+    "Región de Ñuble": [
+     "Chillán"
+    ]
+   },
+   "Frutilla": {
+    "Región del Maule": [
+     "Chillán"
+    ]
+   },
+   "Limón": {
+    "Región de O'Higgins": [
+     "Chillán"
+    ]
+   },
+   "Mango": {
+    "Perú": [
+     "Chillán"
+    ]
+   },
+   "Manzana": {
+    "Provincia de Curicó": [
+     "Chillán"
+    ]
+   },
+   "Naranja": {
+    "Región de O'Higgins": [
+     "Chillán"
+    ]
+   },
+   "Nectarín": {
+    "Región de O'Higgins": [
+     "Chillán"
+    ]
+   },
+   "Palta": {
+    "Provincia de Quillota": [
+     "Chillán"
+    ]
+   },
+   "Plátano": {
+    "Ecuador": [
+     "Chillán"
+    ]
+   },
+   "Acelga": {
+    "Región de Ñuble": [
+     "Chillán"
+    ]
+   },
+   "Ajo": {
+    "China": [
+     "Chillán"
+    ]
+   },
+   "Arveja Verde": {
+    "Región de La Araucanía": [
+     "Chillán"
+    ]
+   },
+   "Betarraga": {
+    "Provincia de Diguillín": [
+     "Chillán"
+    ]
+   },
+   "Brócoli": {
+    "Provincia de Diguillín": [
+     "Chillán"
+    ]
+   },
+   "Cebolla": {
+    "Región de O'Higgins": [
+     "Chillán"
+    ]
+   },
+   "Choclo": {
+    "Región del Maule": [
+     "Chillán"
+    ]
+   },
+   "Cilantro": {
+    "Región de Ñuble": [
+     "Chillán"
+    ]
+   },
+   "Lechuga": {
+    "Región del Maule": [
+     "Chillán"
+    ]
+   },
+   "Papa": {
+    "Región del Maule": [
+     "Chillán"
+    ],
+    "Región de Ñuble": [
+     "Chillán"
+    ]
+   },
+   "Perejil": {
+    "Región de Ñuble": [
+     "Chillán"
+    ]
+   },
+   "Pimiento": {
+    "Región del Maule": [
+     "Chillán"
+    ]
+   },
+   "Poroto granado": {
+    "Región Metropolitana": [
+     "Chillán"
+    ]
+   },
+   "Poroto verde": {
+    "Región Metropolitana": [
+     "Chillán"
+    ]
+   },
+   "Repollo": {
+    "Región del Maule": [
+     "Chillán"
+    ]
+   },
+   "Sandia": {
+    "Región de O'Higgins": [
+     "Chillán"
+    ]
+   },
+   "Zapallo italiano": {
+    "Región de O'Higgins": [
+     "Chillán"
+    ],
+    "Región del Maule": [
+     "Chillán"
+    ]
+   }
+  },
+  "Arica": {
+   "Ciruela": {
+    "Región de O'Higgins": [
+     "Arica"
+    ]
+   },
+   "Limón": {
+    "Perú": [
+     "Arica"
+    ]
+   },
+   "Mango": {
+    "Perú": [
+     "Arica"
+    ]
+   },
+   "Acelga": {
+    "Región de Arica y Parinacota": [
+     "Arica"
+    ]
+   },
+   "Albahaca": {
+    "Región de Arica y Parinacota": [
+     "Arica"
+    ]
+   },
+   "Cebollín baby": {
+    "Región de Arica y Parinacota": [
+     "Arica"
+    ]
+   },
+   "Choclo": {
+    "Región de Arica y Parinacota": [
+     "Arica"
+    ]
+   },
+   "Espinaca": {
+    "Región de Arica y Parinacota": [
+     "Arica"
+    ]
+   },
+   "Lechuga": {
+    "Región de Arica y Parinacota": [
+     "Arica"
+    ]
+   },
+   "Perejil": {
+    "Región de Arica y Parinacota": [
+     "Arica"
+    ]
+   },
+   "Ramas de apio": {
+    "Región de Arica y Parinacota": [
+     "Arica"
+    ]
+   }
+  }
+ },
+ "enlace": "https://www.odepa.gob.cl/wp-content/uploads/2026/12/Boletin_Diario_de_Frutas_y_Hortalizas_20261228.xlsx"
+}
