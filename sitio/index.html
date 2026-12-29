@@ -109,13 +109,15 @@ a.fila{align-items:center;padding-bottom:28px}
 .med{border-top:1px solid #dde1ee;padding:12px 0}.lv>.med{border:0;border-radius:24px;padding:16px;margin-top:12px;box-shadow:0 8px 22px rgba(16,108,249,.11)}
 .lv{display:flex;flex-direction:column}.lv>.mini,.lv>.fte{margin-top:10px}
 .mh{display:flex;align-items:center;gap:12px}.mh>div{flex:1;min-width:0}.mh b{display:block;font-size:15px}.mh span{font-size:12px;color:var(--m)}
-.mh i,.marca i,.or i{width:40px;height:40px;flex:none;border-radius:50%;display:flex;align-items:center;justify-content:center;font-style:normal;font-weight:700;background:var(--s);color:var(--a)}
+.mh i,.marca i,.or i{width:24px;height:24px;font-size:12px;flex:none;border-radius:50%;display:flex;align-items:center;justify-content:center;font-style:normal;font-weight:700;background:var(--s);color:var(--a)}
 i.ok,.ve>i{background:var(--ok)!important;color:#fff!important}i.mal{background:var(--mal)!important;color:#fff!important}i.ojo,.am>i{background:var(--ojo)!important;color:#2b1d00!important}
 .mv{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px;background:var(--s);border-radius:16px;padding:10px 12px;font-size:11px;color:var(--m)}.mv b{display:block;font-size:14px;color:var(--t)}
 .med>p{margin-top:8px;font-size:11px;color:var(--m)}
+.or li.info>i,.marca i.info{background:#dadeec;color:#333a5c}.po.info{background:#dadeec;color:#252b48}.or li>.po{margin-top:1px}
+.ct{min-height:100vh}
 .or{list-style:none;margin:0;padding:0}.or li{display:flex;gap:10px;padding:12px 0;border-top:1px solid #dde1ee;align-items:flex-start}
 .or li>div{flex:1;min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:4px}.or b{font-size:14px}.or li span{font-size:12px;line-height:1.45;color:var(--m)}
-.marca{display:flex;gap:12px;align-items:center}.marca>div{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}.marca span{font-size:12px;color:var(--m);line-height:1.4}
+.marca{display:flex;gap:12px;align-items:flex-start}.marca>div{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}.marca span{font-size:12px;color:var(--m);line-height:1.4}
 .nota{font-size:13px;line-height:1.5}.abajo h2{font-size:16px}.abajo p{padding:6px 0}.abajo a{color:var(--a);font-weight:600}
 .menu{position:relative;display:flex;flex-direction:column;gap:4px;font-size:12px;font-weight:600}
 .menu-b{display:flex;justify-content:space-between;align-items:center;min-height:48px;border:0;border-radius:999px;background:#fff;color:var(--t);padding:0 18px;font-size:14px;font-weight:600}
@@ -176,6 +178,10 @@ details[open]::details-content{opacity:1;block-size:auto}
 .deck.n3:has(#n2:checked) .c1{animation:sale .75s cubic-bezier(.45,.05,.25,1)}
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+.or li b,.marca b,.mh b{line-height:20px}
+.mh{align-items:flex-start}.mh i,.marca i,.or i{margin-top:-2px}
+.or li>.po,.marca>.po,.mh>.po{margin-top:-2px;padding-top:4px;padding-bottom:4px;line-height:16px}
+.marca span .fl{display:inline}
 </style></head><body>
 <div id="app"><div id="panel"><div class="top"><div class="fila1"><img id="marca" alt="Mapocho en crisis"><button id="compartir">Compartir</button></div></div><main id="vista"></main></div><nav id="nav" aria-label="Secciones"></nav><div id="mapbox"><div id="map"></div><details class="ley"><summary>Leyenda</summary><ul></ul></details></div></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
@@ -232,6 +238,18 @@ const SIN_MARCA = DATOS.SIN_MARCA;
 const LOC = {};
 function sinFerias(region) {
   const k = 'S ' + region; FOOD[k] = {}; LOC[k] = []; TOP[k] = TOP.M; return k;
+}
+
+// Orígenes de los últimos 7 días que ya no aparecen hoy, con su última fecha
+function antes(region, producto, local, hoy) {
+  const ya = new Set(hoy.map((o) => lugar(o)[0])), visto = new Map();
+  const vale = (d) => (new Date(HOY_ODEPA) - new Date(d)) / 864e5 < 7;
+  for (const d of Object.keys(region[0] === 'N' ? HIST_MERC : HIST_FOOD).filter(vale).sort()) {
+    const os = region[0] === 'N' ? Object.entries(HIST_MERC[d]).filter(([m]) => NOMBRE[m] === local).flatMap(([, q]) => Object.keys(q[producto] || {}))
+      : Object.entries((HIST_FOOD[d][region] || {})[producto] || {}).filter(([, l]) => l.includes(local)).map(([o]) => o);
+    for (const o of os) { const r = lugar(o)[0]; if (!ya.has(r)) visto.set(r, fechaCorta(d).slice(0, -5)); }
+  }
+  return [...visto].sort(([a], [b]) => (b === 'Región Metropolitana') - (a === 'Región Metropolitana'));
 }
 
 // Último día (dentro de 7) en que el producto llegó desde la RM a ese mercado
@@ -337,9 +355,9 @@ function montarComida(raiz, k) {
       else {
         if (k[0] === 'N') h += aviso('azul', 'Datos del mercado mayorista de tu región', 'Tu local puede abastecerse en otro mercado.');
         h += locales.map((local) => {
-          const aqui = todo.filter(([, m]) => m.includes(local)).map(([o]) => o).sort((p, q) => esRM(q) - esRM(p)), previo = aqui.some(esRM) ? null : antesRM(k, actual, local);
+          const aqui = todo.filter(([, m]) => m.includes(local)).map(([o]) => o).sort((p, q) => esRM(q) - esRM(p)), previos = antes(k, actual, local, aqui);
           let li = porRegion(aqui).map(([r, d]) => { const am = r === 'Región Metropolitana'; return '<li class="' + (am ? 'am' : 've') + '"><i>' + (am ? '!' : '✓') + '</i><div><b>' + esc(r) + '</b><span>' + esc(d) + '</span></div>' + pill(am ? 'ojo' : 'ok', am ? 'Consultar origen' : 'Seguro comprar') + '</li>'; }).join('');
-          if (previo) li += '<li class="am"><i>!</i><div><b>Región Metropolitana</b><span>Llegó desde la RM el ' + esc(previo) + '</span></div>' + pill('ojo', 'Consultar origen') + '</li>';
+          li += previos.map(([r, f]) => { const am = r === 'Región Metropolitana'; return '<li class="' + (am ? 'am' : 'info') + '"><i>' + (am ? '!' : '↺') + '</i><div><b>' + esc(r) + '</b><span>Llegó el ' + esc(f) + '</span></div>' + (am ? pill('ojo', 'Consultar origen') : '') + '</li>'; }).join('');
           return acordeon(local, aqui.length ? 'Origen distribuidor' : 'Sin dato en el boletín de ese día', '<ul class="or">' + li + '</ul>' + (DATOS.TEXTOS.notaMercado[local] && aqui.length ? '<p class="mini">' + esc(DATOS.TEXTOS.notaMercado[local]) + '</p>' : ''), { open: true, ico: '<span class="ic s">' + I(IC.tienda, 20) + '</span>' });
         }).join('');
       }
@@ -347,8 +365,8 @@ function montarComida(raiz, k) {
     } else {
       const listas = [...SUPERS, ...DATOS.SOLO_CON_MARCA.filter((n) => marcasDe(actual, n).length)].map((n) => [n, marcasDe(actual, n)]);
       h = listas.map(([n, l]) => {
-        const li = !l.length ? '<li class="am"><i>!</i><div><b>' + esc(SIN_MARCA[n]) + '</b><span>Solo es seguro si la etiqueta dice que es fuera de la RM.</span>' + pill('ojo', 'Revisar etiqueta') + '</div></li>'
-          : l.map(([mn, m]) => { const t = m.mix ? 'am' : m.t === 've' ? 've' : 'info'; return '<li class="' + t + '"><i>' + { am: '!', ve: '✓', info: 'i' }[t] + '</i><div><b>' + esc(mn) + '</b><span>' + esc(m.d) + '</span>' + pill({ ve: 'ok', am: 'ojo', info: 'info' }[t], { ve: 'Validada', am: 'Revisar etiqueta', info: 'No validada' }[t]) + (m.u ? ' ' + link('Ver sitio de la marca', m.u) : '') + '</div></li>'; }).join('');
+        const li = !l.length ? '<li class="am"><i>!</i><div><b>' + esc(SIN_MARCA[n]) + '</b><span>Solo es seguro si la etiqueta dice que es fuera de la RM.</span></div>' + pill('ojo', 'Revisar etiqueta') + '</li>'
+          : l.map(([mn, m]) => { const t = m.mix ? 'am' : m.t === 've' ? 've' : 'info'; return '<li class="' + t + '"><i>' + { am: '!', ve: '✓', info: '?' }[t] + '</i><div><b>' + esc(mn) + '</b><span>' + esc(m.d) + '</span>' + (m.u ? link('Ver sitio de la marca', m.u) : '') + '</div>' + pill({ ve: 'ok', am: 'ojo', info: 'info' }[t], { ve: 'Validada', am: 'Revisar etiqueta', info: 'No validada' }[t]) + '</li>'; }).join('');
         return acordeon(n, 'Origen supermercado', '<ul class="or">' + li + '</ul>', { open: true, ico: '<span class="ic s">' + I(IC.tienda, 20) + '</span>' });
       }).join('') + '<p class="fte">Fuente: webs de las marcas y supermercados, ODEPA y prensa especializada, revisado el ' + DATOS.TEXTOS.fechaMarcas + '. Revisa la marca en el envase. La lista puede estar incompleta.</p>';
     }
@@ -366,14 +384,14 @@ function montarComida(raiz, k) {
 }
 function claveRegion(r) { return r === 'M' || r === 'V' ? r : prepararRegion(r); }
 function embotelladaHTML() {
-  const grupo = (t, titulo) => '<h3>' + titulo + '</h3>' + DATOS.AGUAS.filter((m) => m[0] === t).map(([, n, origen, f, url]) => '<div class="card marca"><i class="' + (t === 've' ? 'ok' : 'info') + '">' + (t === 've' ? '✓' : 'i') + '</i><div><b>' + esc(n) + '</b><span>' + esc(origen) + '</span><span>Fuente: ' + link(f, url) + '</span></div>' + pill(t === 've' ? 'ok' : 'info', t === 've' ? 'Validada' : 'No validada') + '</div>').join('');
+  const grupo = (t, titulo) => '<h3>' + titulo + '</h3>' + DATOS.AGUAS.filter((m) => m[0] === t).map(([, n, origen, f, url]) => '<div class="card marca"><i class="' + (t === 've' ? 'ok' : 'info') + '">' + (t === 've' ? '✓' : '?') + '</i><div><b>' + esc(n) + '</b><span>' + esc(origen) + '</span><span>Fuente: ' + link(f, url) + '</span></div>' + pill(t === 've' ? 'ok' : 'info', t === 've' ? 'Validada' : 'No validada') + '</div>').join('');
   return '<p class="mini">' + esc(DATOS.TEXTOS.notaEmbotellada) + ' ' + link(...DATOS.TEXTOS.minsalAguas) + '</p>' +
-    grupo('ve', 'Origen fuera de la RM') + grupo('am', 'Consultar origen') + '<p class="fte">Origen según lo publicado por cada fuente, revisado el ' + DATOS.TEXTOS.fechaAguas + '. No es un análisis del agua. Revisa la etiqueta. La lista puede estar incompleta.</p>';
+    grupo('ve', 'Origen fuera de la RM') + grupo('am', 'Sin origen validado') + '<p class="fte">Origen según lo publicado por cada fuente, revisado el ' + DATOS.TEXTOS.fechaAguas + '. No es un análisis del agua. Revisa la etiqueta. La lista puede estar incompleta.</p>';
 }
 function alimentos(tab) {
   const ops = [['M', 'Región Metropolitana'], ['V', 'Región de Valparaíso'], ...Object.keys(COMUNAS).filter((r) => !/Metropolitana|Valpara|Insular/.test(r)).map((r) => [r, nombreRegion(r)])];
   const menu = '<div class="menu"><span>Selecciona tu región</span><button class="menu-b" aria-expanded="false"><span>' + esc(ops.find((o) => o[0] === region)[1]) + '</span><span class="ch">▾</span></button><div class="menu-l" role="listbox">' + ops.map(([v, t]) => '<button role="option" data-v="' + esc(v) + '" aria-selected="' + (v === region) + '">' + esc(t) + '</button>').join('') + '</div></div>';
-  return cabeza('Alimentos', { ico: 'manzana', mas: menu }) + '<div class="ola"><div class="tabs" role="tablist"><button role="tab" data-go="#alimentos" aria-selected="' + !tab + '">' + I(IC.manzana, 18) + 'Frutas y verduras</button><button role="tab" data-go="#embotellada" aria-selected="' + !!tab + '">' + I(IC.botella, 18) + 'Agua embotellada</button></div>' + (tab ? embotelladaHTML() : comidaHTML()) + pie('ODEPA, marcas y supermercados. Cada lista muestra su fecha.') + '</div>';
+  return cabeza('Alimentos', { ico: 'manzana', mas: menu }) + '<div class="ola"><div class="tabs" role="tablist"><button role="tab" data-t="fruta" aria-selected="' + !tab + '">' + I(IC.manzana, 18) + 'Frutas y verduras</button><button role="tab" data-t="agua" aria-selected="' + !!tab + '">' + I(IC.botella, 18) + 'Agua embotellada</button></div>' + '<div class="ct">' + (tab ? embotelladaHTML() : comidaHTML()) + '</div>' + pie('ODEPA, marcas y supermercados. Cada lista muestra su fecha.') + '</div>';
 }
 
 /* agua de la llave */
@@ -542,11 +560,16 @@ function ir() {
 function montar(c, vista, arg) {
   $$('[data-volver]', c).forEach((b) => (b.onclick = () => { location.hash = vista === 'comuna' ? '#inicio' : pila.length > 1 ? pila[pila.length - 2] : '#inicio'; }));
   if (vista === 'alimentos' || vista === 'embotellada') {
-    deslizante($('.tabs', c), () => {});
+    let enAgua = vista === 'embotellada';
+    deslizante($('.tabs', c), (bt) => {
+      enAgua = bt.dataset.t === 'agua'; const h = enAgua ? '#embotellada' : '#alimentos', ct = $('.ct', c);
+      history.replaceState(null, '', h); actualHash = h; pila[pila.length - 1] = h; document.body.dataset.vista = h.slice(1);
+      ct.innerHTML = enAgua ? embotelladaHTML() : comidaHTML(); if (!enAgua) montarComida(c, claveRegion(region));
+    });
     if (vista === 'alimentos') montarComida(c, claveRegion(region));
     const m = $('.menu', c), b = $('.menu-b', m), abre = (v) => { m.classList.toggle('abierto', v); $('.hd', c).classList.toggle('arriba', v); b.setAttribute('aria-expanded', v); };
     b.onclick = () => abre(!m.classList.contains('abierto'));
-    $$('[role=option]', m).forEach((o, i) => { o.style.transitionDelay = Math.min(i, 6) * 30 + 'ms'; o.onclick = () => { region = o.dataset.v; $('span', b).textContent = o.textContent; $$('[role=option]', m).forEach((x) => x.setAttribute('aria-selected', x === o)); abre(false); if (vista === 'alimentos') montarComida(c, claveRegion(region)); }; });
+    $$('[role=option]', m).forEach((o, i) => { o.style.transitionDelay = Math.min(i, 6) * 30 + 'ms'; o.onclick = () => { region = o.dataset.v; $('span', b).textContent = o.textContent; $$('[role=option]', m).forEach((x) => x.setAttribute('aria-selected', x === o)); abre(false); if (!enAgua) montarComida(c, claveRegion(region)); }; });
     c.onclick = (e) => { if (!m.contains(e.target)) abre(false); };
   } else c.onclick = null;
   if (vista === 'llave') montarLlave(c);
