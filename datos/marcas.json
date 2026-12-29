@@ -453,6 +453,9 @@
   "Frest": "F",
   "Unimarc": "U"
  },
+ "REGIONES_TIENDA": {
+  "Frest": {"regiones": ["M"], "fuente": "https://www.frest.cl/", "fecha": "2026-12-29"}
+ },
  "SOLO_CON_MARCA": [
   "Frest",
   "Unimarc"
