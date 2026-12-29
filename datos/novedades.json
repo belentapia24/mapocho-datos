@@ -1,6 +1,20 @@
 {
- "fecha": "2026-12-28",
+ "fecha": "2026-12-29",
  "items": [
+  {
+   "tema": "Los Bronces",
+   "texto": "Anglo American reconoce nuevas filtraciones: otros 172.800 litros.",
+   "fuente": "BioBioChile",
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/28/anglo-american-reconoce-que-continuan-las-filtraciones-de-soluciones-industriales-hacia-el-rio-mapocho.shtml",
+   "fecha": "2026-12-28"
+  },
+  {
+   "tema": "Protestas",
+   "texto": "Protesta contra Anglo American termina con incidentes en Plaza Baquedano.",
+   "fuente": "Cooperativa",
+   "url": "https://www.cooperativa.cl/noticias/pais/manifestaciones/violentos-incidentes-marcaron-nueva-jornada-de-protesta-contra-anglo/2026-12-28/221252.html",
+   "fecha": "2026-12-28"
+  },
   {
    "tema": "Río Mapocho",
    "texto": "Manganeso en San Enrique: 0,391 mg/L, por primera vez bajo 0,4.",
@@ -23,24 +37,10 @@
    "fecha": "2026-12-28"
   },
   {
-   "tema": "Marchas",
-   "texto": "Marcha este domingo en Santiago. Modatima convoca otra el lunes, 18:00.",
-   "fuente": "El Mostrador",
-   "url": "https://www.elmostrador.cl/noticias/pais/2026/12/27/manifestantes-exigen-el-cierre-de-los-bronces-en-nueva-jornada-de-protestas-por-el-mapocho",
-   "fecha": "2026-12-27"
-  },
-  {
    "tema": "Los Bronces",
    "texto": "La SMA extendió la paralización hasta el 15 de enero de 2027.",
    "fuente": "BioBioChile",
    "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/26/sma-extiende-paralizacion-de-los-bronces-hasta-el-15-de-enero-la-empresa-no-ha-dado-las-garantias.shtml",
-   "fecha": "2026-12-26"
-  },
-  {
-   "tema": "Lechugas",
-   "texto": "Se levantó la restricción a las lechugas, salvo en un predio de María Pinto.",
-   "fuente": "El Mostrador",
-   "url": "https://www.elmostrador.cl/noticias/pais/2026/12/26/mapocho-gobierno-levanta-restriccion-a-lechugas-y-advierte-que-los-bronces-esta-lejos-de-reabrir/",
    "fecha": "2026-12-26"
   }
  ]
