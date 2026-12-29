@@ -2,11 +2,25 @@
  "fecha": "2026-12-29",
  "items": [
   {
-   "tema": "Los Bronces",
-   "texto": "Anglo American reconoce nuevas filtraciones: otros 172.800 litros.",
+   "tema": "Indemnización",
+   "texto": "Fondo para agricultores afectados en estudio: aún sin montos ni fecha.",
+   "fuente": "Meganoticias",
+   "url": "https://www.meganoticias.cl/nacional/539741-fondo-compensacion-agricultores-derrames-los-bronces-rio-mapocho-29-12-2026.html",
+   "fecha": "2026-12-29"
+  },
+  {
+   "tema": "Filtraciones",
+   "texto": "Gobierno: no hay derrames nuevos, son filtraciones del vertido del 19 dic.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/america/america-latina/2026/12/29/chile-descarta-mas-derrames-en-el-rio-mapocho-y-asegura-que-se-trata-de-filtraciones-de-residuos-en-los-bronces/",
+   "fecha": "2026-12-29"
+  },
+  {
+   "tema": "Tuberías",
+   "texto": "Tuberías de la mina fallaron al menos 10 de 21 días, según su reporte.",
    "fuente": "BioBioChile",
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/28/anglo-american-reconoce-que-continuan-las-filtraciones-de-soluciones-industriales-hacia-el-rio-mapocho.shtml",
-   "fecha": "2026-12-28"
+   "url": "https://www.biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2026/12/29/agua-limpia-que-se-vuelve-acido-y-tuberia-que-se-rompe-a-diario-las-fallas-cronicas-de-anglo-american.shtml",
+   "fecha": "2026-12-29"
   },
   {
    "tema": "Protestas",
@@ -28,20 +42,6 @@
    "fuente": "La Tribuna",
    "url": "https://www.latribuna.cl/salud/2026/12/28/ministra-de-salud-asegura-que-alimentos-cosechados-en-la-region-metropolitana-son-seguros-tras-derrame-en-los-bronces.html",
    "fecha": "2026-12-28"
-  },
-  {
-   "tema": "Riego",
-   "texto": "OLCA pide a la Corte suspender el riego. El Gobierno dice que es seguro.",
-   "fuente": "Pressenza",
-   "url": "https://www.pressenza.com/es/2026/12/olca-presenta-recurso-de-proteccion-por-reabrir-las-bocatomas-del-mapocho/",
-   "fecha": "2026-12-28"
-  },
-  {
-   "tema": "Los Bronces",
-   "texto": "La SMA extendió la paralización hasta el 15 de enero de 2027.",
-   "fuente": "BioBioChile",
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/26/sma-extiende-paralizacion-de-los-bronces-hasta-el-15-de-enero-la-empresa-no-ha-dado-las-garantias.shtml",
-   "fecha": "2026-12-26"
   }
  ]
 }
