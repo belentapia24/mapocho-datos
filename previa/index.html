@@ -569,7 +569,7 @@ function inicio() {
   return '<div class="hd home"><div class="htop"><img class="logo" src="' + LOGO + '" alt="Mapocho en crisis"><button class="share" aria-label="Compartir">' + I(IC.compartir, 20) + '</button></div><h1>' + esc(DATOS.TEXTOS.inicioTitulo) + '</h1>' + buscador('Busca tu comuna o un alimento') +
     '<div class="chips" role="group" aria-label="Accesos rápidos por comuna">' + ['Santiago', 'Maipú', 'Providencia', 'Melipilla', 'Valparaíso'].map((c) => '<a href="#comuna/' + encodeURIComponent(c) + '">' + c + '</a>').join('') + '</div></div>' +
     '<div class="ola"><h2>Qué puedes revisar</h2><div class="g2">' +
-    tarjeta('#alimentos', 'manzana', 'Frutas y verduras', 'Revisa de dónde vienen antes de comprar', 'caja') + tarjeta('#embotellada', 'botella', 'Agua embotellada', 'Revisa el origen de cada marca', 'caja') +
+    tarjeta('#alimentos', 'manzana', 'Alimentos', 'Revisa de dónde vienen antes de comprar', 'caja') + tarjeta('#embotellada', 'botella', 'Agua embotellada', 'Revisa el origen de cada marca', 'caja') +
     tarjeta('#llave', 'llave', 'Agua de la llave', 'Mira el informe según tu comuna', 'caja blanca') + tarjeta('#datos', 'rio', 'Ríos y riego', 'Mediciones de ríos y estado del riego', 'caja blanca') + '</div>' + novedades() +
     pie('Se basa en informes de la DGA, la SISS, el Minsal y Odepa. Cada dato muestra su fecha.') + '</div>';
 }
