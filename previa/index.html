@@ -885,6 +885,26 @@ $('#marca').src = LOGO;
   });
   addEventListener('click', (e) => { if (deslizo && e.target.closest('.deck')) { e.preventDefault(); e.stopPropagation(); deslizo = false; } }, true);
 }
+{
+  const quietos = matchMedia('(prefers-reduced-motion: reduce)');
+  const SEL = '#vista .ola>*:not(.g2):not(.ct), #vista .g2>*, #vista .resu>*, #vista .lv>*, #vista .hoja>*, #vista .ct>*:not(.comida)';
+  const ver = new IntersectionObserver((es) => {
+    es.filter((e) => e.isIntersecting).forEach((e, i) => {
+      const el = e.target; ver.unobserve(el); el.style.opacity = '';
+      el.animate([{ opacity: 0, translate: '0 32px', scale: .97 }, { opacity: 1, translate: '0 0', scale: 1 }], { duration: 700, delay: Math.min(i, 4) * 80, easing: 'cubic-bezier(.22,1,.36,1)', fill: 'backwards' });
+    });
+  }, { rootMargin: '0px 0px -8% 0px' });
+  const prepara = () => {
+    if (quietos.matches) return;
+    document.querySelectorAll(SEL).forEach((el) => {
+      if (el.dataset.rv) return; el.dataset.rv = 1;
+      if (el.getBoundingClientRect().top < innerHeight * .92) return;
+      el.style.opacity = 0; ver.observe(el);
+    });
+  };
+  new MutationObserver(prepara).observe(document.getElementById('app'), { childList: true, subtree: true });
+  setTimeout(prepara, 0);
+}
 crearMapa();
 addEventListener('hashchange', ir);
 ancho.addEventListener('change', ir);
