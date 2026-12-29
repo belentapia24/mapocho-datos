@@ -631,7 +631,7 @@ function montarComida(raiz, k) {
 }
 function claveRegion(r) { return r === 'M' || r === 'V' ? r : prepararRegion(r); }
 function embotelladaHTML() {
-  const grupo = (t, titulo) => '<h3>' + titulo + '</h3>' + DATOS.AGUAS.filter((m) => m[0] === t).map(([, n, origen, f, url]) => '<div class="card marca"><i class="' + (t === 've' ? 'ok' : 'info') + '">' + (t === 've' ? '✓' : '?') + '</i><div><b>' + esc(n) + '</b><span>' + esc(origen) + '</span><span>Fuente: ' + link(f, url) + '</span></div>' + pill(t === 've' ? 'ok' : 'info', t === 've' ? 'Validada' : 'No validada') + '</div>').join('');
+  const grupo = (t, titulo) => '<h3>' + titulo + '</h3>' + DATOS.AGUAS.filter((m) => m[0] === t).map(([, n, origen, f, url]) => '<div class="card marca"><i class="' + (t === 've' ? 'ok' : 'info') + '">' + (t === 've' ? '✓' : '?') + '</i><div><b>' + esc(n) + '</b><span>' + esc(origen) + '</span><span>Fuente: ' + link(f, url) + '</span></div>' + pill(t === 've' ? 'ok' : 'info', t === 've' ? 'Recomendado' : 'No validada') + '</div>').join('');
   return '<p class="mini">' + esc(DATOS.TEXTOS.notaEmbotellada) + ' ' + link(...DATOS.TEXTOS.minsalAguas) + '</p>' +
     grupo('ve', 'Origen fuera de la RM') + grupo('am', 'Sin origen validado') + '<p class="fte">Origen según lo publicado por cada fuente, revisado el ' + DATOS.TEXTOS.fechaAguas + '. No es un análisis del agua. Revisa la etiqueta. La lista puede estar incompleta.</p>';
 }
