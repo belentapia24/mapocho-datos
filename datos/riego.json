@@ -17,25 +17,25 @@
    {
     "nombre": "San Enrique",
     "detalle": "Río Mapocho",
-    "muestreo": "27 dic 2026",
+    "muestreo": "29 dic 2026, 07:00",
     "filas": [
      {
       "elemento": "Manganeso",
       "desc": "Metal del suelo y la minería",
-      "estado": "Cumple",
-      "medido": "0,470 mg/L",
-      "limite_titulo": "Límite",
-      "limite": "bajo 0,6 mg/L",
-      "nota": "Es un dato del día. Para captar debe mantenerse así de forma sostenida."
+      "estado": "No cumple",
+      "medido": "0,582 mg/L",
+      "limite_titulo": "Norma permite",
+      "limite": "hasta 0,20 mg/L",
+      "nota": "2,9 veces el máximo de riego. Apenas bajo 0,6, el límite para que la planta capte agua."
      }
     ],
     "fuentes": [
      [
-      "SISS, en Reporte Mapocho",
-      "https://www.gob.cl/reportemapocho/"
+      "BioBioChile, 29 dic",
+      "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/29/se-requiere-estabilidad-sostenida-aguas-andinas-condiciona-reabrir-plantas-por-indices-de-manganeso.shtml"
      ]
     ],
-    "fuente_texto": "Fuente: SISS, en Reporte Mapocho"
+    "fuente_texto": "Fuente: BioBioChile, 29 dic"
    },
    {
     "nombre": "Las Mercedes",

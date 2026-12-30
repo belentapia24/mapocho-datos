@@ -15,10 +15,10 @@
    "Diario El Pulso, 25 dic",
    "https://www.diarioelpulso.cl/2026/12/25/crisis-de-los-bronces-informe-preliminar-detecta-manganeso-hasta-54-veces-por-sobre-el-limite-de-riego-en-el-rio-maipo/"
   ],
-  "dga": "La Dirección General de Aguas dice que los niveles están dentro del rango histórico y no prueban relación con Los Bronces. ",
+  "dga": "La DGA dijo el 25 dic que los niveles estaban dentro del rango histórico y no probaban relación con Los Bronces. Su informe 433 (muestras del 22 dic) midió 0,864 y 0,855 mg/L de manganeso en Cabimbao y Puente Lo Gallardo; el máximo para riego es 0,20. El cobre también superó el máximo. ",
   "dgaFuente": [
-   "BioBioChile, 25 dic",
-   "https://www.biobiochile.cl/noticias/nacional/region-de-valparaiso/2026/12/25/dga-por-mediciones-en-rio-maipo-estan-dentro-de-rango-historico-y-no-prueban-relacion-con-los-bronces.shtml"
+   "DGA, informe 433 (PDF)",
+   "https://sniaqa.mop.gob.cl/informes-laboratorio-ambiental/api/informes/Informe%20de%20ensayo%20433-26.pdf"
   ],
   "pozoEstado": "✕ Manganeso sobre la norma de riego",
   "pozo": [
