@@ -1,47 +1,47 @@
 {
- "fecha": "2026-12-29",
+ "fecha": "2026-12-30",
  "items": [
   {
-   "tema": "Indemnización",
-   "texto": "Fondo para agricultores afectados en estudio: aún sin montos ni fecha.",
+   "tema": "Fondo",
+   "texto": "Anglo anuncia US$100 millones para afectados; falta definir la entrega.",
+   "fuente": "Radio U. de Chile",
+   "url": "https://radio.uchile.cl/2026/12/30/anglo-american-anuncia-fondo-de-ayuda-por-us100-millones-para-afectados-por-emergencia-del-rio-mapocho/",
+   "fecha": "2026-12-30"
+  },
+  {
+   "tema": "Agua potable",
+   "texto": "Manganeso bajo el límite 4 días; gobierno descarta racionamiento por ahora.",
    "fuente": "Meganoticias",
-   "url": "https://www.meganoticias.cl/nacional/539741-fondo-compensacion-agricultores-derrames-los-bronces-rio-mapocho-29-12-2026.html",
-   "fecha": "2026-12-29"
+   "url": "https://www.meganoticias.cl/nacional/539817-contaminacion-rio-mapocho-ministro-mas-descarta-racionamiento-agua-manganeso-bajo-norma-30-12-2026.html",
+   "fecha": "2026-12-30"
   },
   {
-   "tema": "Filtraciones",
-   "texto": "Gobierno: no hay derrames nuevos, son filtraciones del vertido del 19 dic.",
+   "tema": "Sedimentos",
+   "texto": "Anglo advierte que sedimentos podrían seguir contaminando; falta medirlo.",
+   "fuente": "BioBioChile",
+   "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/30/anglo-advierte-que-sedimentos-podrian-reactivar-contaminacion-en-el-mapocho-y-mapea-62-mil-hectareas.shtml",
+   "fecha": "2026-12-30"
+  },
+  {
+   "tema": "Agricultores",
+   "texto": "38 pequeños agricultores reportan problemas; 10 casos ya validados.",
    "fuente": "Infobae",
-   "url": "https://www.infobae.com/america/america-latina/2026/12/29/chile-descarta-mas-derrames-en-el-rio-mapocho-y-asegura-que-se-trata-de-filtraciones-de-residuos-en-los-bronces/",
-   "fecha": "2026-12-29"
+   "url": "https://www.infobae.com/america/america-latina/2026/12/30/chile-descarto-que-residuos-mineros-que-contaminaron-el-rio-mapocho-hayan-afectado-la-flora-y-fauna-local/",
+   "fecha": "2026-12-30"
   },
   {
-   "tema": "Tuberías",
-   "texto": "Tuberías de la mina fallaron al menos 10 de 21 días, según su reporte.",
-   "fuente": "BioBioChile",
-   "url": "https://www.biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2026/12/29/agua-limpia-que-se-vuelve-acido-y-tuberia-que-se-rompe-a-diario-las-fallas-cronicas-de-anglo-american.shtml",
-   "fecha": "2026-12-29"
-  },
-  {
-   "tema": "Río Mapocho",
-   "texto": "Manganeso en San Enrique: 0,582 mg/L el 29 dic, apenas bajo el límite para potabilizar.",
-   "fuente": "BioBioChile",
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/29/se-requiere-estabilidad-sostenida-aguas-andinas-condiciona-reabrir-plantas-por-indices-de-manganeso.shtml",
-   "fecha": "2026-12-29"
-  },
-  {
-   "tema": "Protestas",
-   "texto": "Protesta contra Anglo American termina con incidentes en Plaza Baquedano.",
+   "tema": "Plantas",
+   "texto": "Aguas Andinas mantiene 6 plantas detenidas; espera un río más estable.",
    "fuente": "Cooperativa",
-   "url": "https://www.cooperativa.cl/noticias/pais/manifestaciones/violentos-incidentes-marcaron-nueva-jornada-de-protesta-contra-anglo/2026-12-28/221252.html",
-   "fecha": "2026-12-28"
+   "url": "https://www.cooperativa.cl/noticias/pais/servicios-basicos/agua/aguas-andinas-mantendra-paralizadas-seis-plantas-pese-a-mejoria-en-la/2026-12-29/154615.html",
+   "fecha": "2026-12-29"
   },
   {
-   "tema": "Alimentos",
-   "texto": "Ministra de Salud: alimentos cosechados en la RM son seguros.",
-   "fuente": "La Tribuna",
-   "url": "https://www.latribuna.cl/salud/2026/12/28/ministra-de-salud-asegura-que-alimentos-cosechados-en-la-region-metropolitana-son-seguros-tras-derrame-en-los-bronces.html",
-   "fecha": "2026-12-28"
+   "tema": "Datos",
+   "texto": "Minsal publica en línea datos del Mapocho; faltan algunos organismos.",
+   "fuente": "BioBioChile",
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/29/nuevo-sitio-del-minsal-permitira-revisar-datos-del-rio-mapocho-en-medio-de-emergencia-ambiental.shtml",
+   "fecha": "2026-12-29"
   }
  ]
 }
