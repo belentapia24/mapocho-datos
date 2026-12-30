@@ -17,6 +17,7 @@ jobs:
       - name: Recuperar lo visto la última vez
         run: |
           git fetch -q origin vigia && git show FETCH_HEAD:estado.json > estado.json || rm -f estado.json
+          git checkout -q FETCH_HEAD -- informes 2>/dev/null && git reset -q -- informes || true
       - run: pip install playwright && playwright install --with-deps chromium
       - run: python robot/vigia_agua.py
       - name: Guardar
@@ -25,5 +26,6 @@ jobs:
           git config user.email "robot@users.noreply.github.com"
           git checkout -B vigia
           git add -f estado.json resumen-agua.md
+          if ls informes/*.pdf >/dev/null 2>&1; then git add -f informes; fi
           git commit -qm "Revisión de fuentes de agua"
           git push -f origin vigia
