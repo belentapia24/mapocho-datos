@@ -1,6 +1,27 @@
 {
- "fecha": "2026-12-30",
+ "fecha": "2027-01-01",
  "items": [
+  {
+   "tema": "Lechugas",
+   "texto": "INTA: 11 lechugas bajo el límite, pero son del 21 dic y pide cautela.",
+   "fuente": "BioBioChile",
+   "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/31/inta-detecta-exceso-de-manganeso-en-agua-de-riego-y-mayor-presencia-de-metales-en-suelos-de-curacavi.shtml",
+   "fecha": "2026-12-31"
+  },
+  {
+   "tema": "Riego",
+   "texto": "Riego en Curacaví: manganeso 12 veces sobre el límite el 21 dic.",
+   "fuente": "El Mostrador",
+   "url": "https://www.elmostrador.cl/noticias/pais/2026/12/31/mapocho-inta-detecta-126-veces-el-limite-de-manganeso-en-agua-de-riego-y-pide-cautela-con-lechugas",
+   "fecha": "2026-12-31"
+  },
+  {
+   "tema": "Deshielo",
+   "texto": "Deshielo sube en Los Bronces; gobierno dice que las obras resisten.",
+   "fuente": "La Tercera",
+   "url": "https://www.latercera.com/nacional/noticia/los-bronces-gobierno-asegura-que-obras-resisten-el-aumento-de-los-deshielos-y-pide-a-la-empresa-iniciar-compensaciones-en-enero/",
+   "fecha": "2026-12-31"
+  },
   {
    "tema": "Fondo",
    "texto": "Anglo anuncia US$100 millones para afectados; falta definir la entrega.",
@@ -21,27 +42,6 @@
    "fuente": "BioBioChile",
    "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/30/anglo-advierte-que-sedimentos-podrian-reactivar-contaminacion-en-el-mapocho-y-mapea-62-mil-hectareas.shtml",
    "fecha": "2026-12-30"
-  },
-  {
-   "tema": "Agricultores",
-   "texto": "38 pequeños agricultores reportan problemas; 10 casos ya validados.",
-   "fuente": "Infobae",
-   "url": "https://www.infobae.com/america/america-latina/2026/12/30/chile-descarto-que-residuos-mineros-que-contaminaron-el-rio-mapocho-hayan-afectado-la-flora-y-fauna-local/",
-   "fecha": "2026-12-30"
-  },
-  {
-   "tema": "Plantas",
-   "texto": "Aguas Andinas mantiene 6 plantas detenidas; espera un río más estable.",
-   "fuente": "Cooperativa",
-   "url": "https://www.cooperativa.cl/noticias/pais/servicios-basicos/agua/aguas-andinas-mantendra-paralizadas-seis-plantas-pese-a-mejoria-en-la/2026-12-29/154615.html",
-   "fecha": "2026-12-29"
-  },
-  {
-   "tema": "Datos",
-   "texto": "Minsal publica en línea datos del Mapocho; faltan algunos organismos.",
-   "fuente": "BioBioChile",
-   "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/29/nuevo-sitio-del-minsal-permitira-revisar-datos-del-rio-mapocho-en-medio-de-emergencia-ambiental.shtml",
-   "fecha": "2026-12-29"
   }
  ]
 }
