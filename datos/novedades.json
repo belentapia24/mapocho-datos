@@ -2,6 +2,27 @@
  "fecha": "2027-01-01",
  "items": [
   {
+   "tema": "Agua potable",
+   "texto": "Gobierno: manganeso lleva 6 días bajo el límite en San Enrique.",
+   "fuente": "Diario Financiero",
+   "url": "https://www.df.cl/empresas/mineria/los-bronces-gobierno-reporta-18-medidas-de-mitigacion-terminadas-y",
+   "fecha": "2027-01-01"
+  },
+  {
+   "tema": "Obras",
+   "texto": "Gobierno: sin nuevas filtraciones, pero faltan 12 de 30 medidas.",
+   "fuente": "Pauta",
+   "url": "https://www.pauta.cl/actualidad/2027/01/01/los-bronces-mas-reporta-18-de-30-medidas-terminadas-y-descarta-nuevos-derrames-y-filtraciones-en-la-faena.html",
+   "fecha": "2027-01-01"
+  },
+  {
+   "tema": "Río Maipo",
+   "texto": "INDH pide datos por metales donde el río Maipo llega al mar.",
+   "fuente": "En la Ciudad",
+   "url": "https://www.enlaciudad.cl/2027/01/indh-de-valparaiso-oficio-autoridades.html",
+   "fecha": "2027-01-01"
+  },
+  {
    "tema": "Lechugas",
    "texto": "INTA: 11 lechugas bajo el límite, pero son del 21 dic y pide cautela.",
    "fuente": "BioBioChile",
@@ -21,27 +42,6 @@
    "fuente": "La Tercera",
    "url": "https://www.latercera.com/nacional/noticia/los-bronces-gobierno-asegura-que-obras-resisten-el-aumento-de-los-deshielos-y-pide-a-la-empresa-iniciar-compensaciones-en-enero/",
    "fecha": "2026-12-31"
-  },
-  {
-   "tema": "Fondo",
-   "texto": "Anglo anuncia US$100 millones para afectados; falta definir la entrega.",
-   "fuente": "Radio U. de Chile",
-   "url": "https://radio.uchile.cl/2026/12/30/anglo-american-anuncia-fondo-de-ayuda-por-us100-millones-para-afectados-por-emergencia-del-rio-mapocho/",
-   "fecha": "2026-12-30"
-  },
-  {
-   "tema": "Agua potable",
-   "texto": "Manganeso bajo el límite 4 días; gobierno descarta racionamiento por ahora.",
-   "fuente": "Meganoticias",
-   "url": "https://www.meganoticias.cl/nacional/539817-contaminacion-rio-mapocho-ministro-mas-descarta-racionamiento-agua-manganeso-bajo-norma-30-12-2026.html",
-   "fecha": "2026-12-30"
-  },
-  {
-   "tema": "Sedimentos",
-   "texto": "Anglo advierte que sedimentos podrían seguir contaminando; falta medirlo.",
-   "fuente": "BioBioChile",
-   "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/30/anglo-advierte-que-sedimentos-podrian-reactivar-contaminacion-en-el-mapocho-y-mapea-62-mil-hectareas.shtml",
-   "fecha": "2026-12-30"
   }
  ]
 }
