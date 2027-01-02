@@ -92,33 +92,38 @@
   [
    "Mapocho tras el estero Colina",
    [
-    "Cobre 0,519 (límite 0,2)",
-    "Manganeso 0,649 (límite 0,2)"
+    "Aluminio 8,78 (límite 5)",
+    "Cobre 0,839 (límite 0,2)",
+    "Hierro 7,91 (límite 5)",
+    "Manganeso 0,819 (límite 0,2)"
    ],
-   "22 dic"
+   "23 dic"
   ],
   [
    "Mapocho tras el Zanjón de la Aguada",
    [
-    "Cobre 0,482 (límite 0,2)",
-    "Manganeso 0,614 (límite 0,2)"
+    "Aluminio 5,32 (límite 5)",
+    "Cobre 0,403 (límite 0,2)",
+    "Hierro 5,21 (límite 5)",
+    "Manganeso 0,529 (límite 0,2)"
    ],
-   "22 dic"
+   "23 dic"
   ],
   [
    "Mapocho en El Monte",
    [
-    "Aluminio 5,06 (límite 5)",
-    "Cobre 0,599 (límite 0,2)",
-    "Manganeso 0,746 (límite 0,2)"
+    "Aluminio 5,02 (límite 5)",
+    "Cobre 0,419 (límite 0,2)",
+    "Manganeso 0,563 (límite 0,2)"
    ],
-   "22 dic"
+   "23 dic"
   ]
  ],
  "EMITIDO": {
   "15 dic": "22 dic",
   "17 dic": "22 dic",
-  "22 dic": "28 dic (preliminar)"
+  "22 dic": "28 dic (preliminar)",
+  "23 dic": "30 dic (preliminar)"
  },
  "INFORMES": {
   "Mapocho en Los Almendros": [
@@ -146,16 +151,16 @@
    "https://sniaqa.mop.gob.cl/informes-laboratorio-ambiental/api/informes/Informe%20de%20ensayo%20439-26.pdf"
   ],
   "Mapocho tras el estero Colina": [
-   "Informe DGA 440/26, preliminar (PDF)",
-   "https://sniaqa.mop.gob.cl/informes-laboratorio-ambiental/api/informes/Informe%20de%20ensayo%20440-26.pdf"
+   "Informe DGA 441/26, preliminar (PDF)",
+   "https://sniaqa.mop.gob.cl/informes-laboratorio-ambiental/api/informes/Informe%20de%20ensayo%20441-26.pdf"
   ],
   "Mapocho tras el Zanjón de la Aguada": [
-   "Informe DGA 440/26, preliminar (PDF)",
-   "https://sniaqa.mop.gob.cl/informes-laboratorio-ambiental/api/informes/Informe%20de%20ensayo%20440-26.pdf"
+   "Informe DGA 441/26, preliminar (PDF)",
+   "https://sniaqa.mop.gob.cl/informes-laboratorio-ambiental/api/informes/Informe%20de%20ensayo%20441-26.pdf"
   ],
   "Mapocho en El Monte": [
-   "Informe DGA 440/26, preliminar (PDF)",
-   "https://sniaqa.mop.gob.cl/informes-laboratorio-ambiental/api/informes/Informe%20de%20ensayo%20440-26.pdf"
+   "Informe DGA 441/26, preliminar (PDF)",
+   "https://sniaqa.mop.gob.cl/informes-laboratorio-ambiental/api/informes/Informe%20de%20ensayo%20441-26.pdf"
   ]
  },
  "INFORME_COMUNA": {
@@ -164,8 +169,8 @@
    "https://sniaqa.mop.gob.cl/informes-laboratorio-ambiental/api/informes/Informe%20de%20ensayo%20439-26.pdf"
   ],
   "rio": [
-   "Informe DGA 440/26, preliminar (PDF)",
-   "https://sniaqa.mop.gob.cl/informes-laboratorio-ambiental/api/informes/Informe%20de%20ensayo%20440-26.pdf"
+   "Informe DGA 441/26, preliminar (PDF)",
+   "https://sniaqa.mop.gob.cl/informes-laboratorio-ambiental/api/informes/Informe%20de%20ensayo%20441-26.pdf"
   ]
  }
 }
